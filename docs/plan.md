@@ -53,3 +53,15 @@ d. after 1955): it stays in copyright there. The edition as a whole is marked U.
 3. Layout: each volume's front matter, the treatises with their numbered sections, MacKenna's notes and explanatory
    matter, the Greek words, and each volume's index if it has one.
 4. Notes, italics (slant), then EPUB, PDF, MOBI and release, as one book in five volumes.
+
+## Done (25 Dec 2026)
+
+- Every page of the five volumes settled: no open passage left (scripts/settled.py holds the places decided on the
+  scan, 314 of them, most in Volume V, which has no witness).
+- Volume IV's missing leaf (pp. 2-3) set from the Toronto copy (proofreading/hand.md), and the tables of the Note on
+  the Order of the Tractates (ii.245) set by hand.
+- Every tractate's sections run 1..n (scripts/check_sections.py); eight numbers that neither reading has are given in
+  layout.SECTION_AT, each read on the scan.
+- Five misprints corrected (proofreading/book-errors.md); every "ae" checked on the scan (the book prints both
+  Timæus and Timaeus).
+- EPUB: 73 files of text, 54 tractates, 668 numbered sections, 920 page markers (i.1 to v.254); EPUBCheck clean.
