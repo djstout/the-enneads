@@ -728,6 +728,25 @@ DATELINE = re.compile(rf"(?:{text.MONTHS}|\b\d{{1,2}}(?:st|nd|rd|th)?)\b.*\d{{4}
 VERSE_PAGES = set(range(1, 2000))   # this book's lines set well in are verse
 
 
+def run_in_numbers(out):
+    """A section's number the book sets at the head of its first paragraph ("I. What can it be"), which the
+    paragraph keeps beside the {section} heading made of it: taken off the paragraph."""
+    number = None
+    for k, o in enumerate(out):
+        m = re.match(r"\{section\} (\d+)$", o)
+        if m:
+            number = m.group(1)
+            continue
+        if not o.strip() or o.startswith("<!--"):
+            continue
+        if number:
+            m = re.match(r"([\dIlOoSgzi]{1,3}) ?[.,] (?=\S)", o)
+            if m and m.group(1).translate(LOOKALIKE).lstrip("0") == number:
+                out[k] = o[m.end():]
+        number = None
+    return out
+
+
 def rejoin_centred(out):
     """A line taken as centred that a paragraph goes on from (the next line begins in lower case, or the line has no
     end) is the paragraph's first line: it joins it. A section's number opening it says so too."""
@@ -1048,6 +1067,7 @@ def main():
     flush()
     out.extend(pending)
     out = rejoin_centred(out)          # (the book has no signatures to set apart)
+    out = run_in_numbers(out)
     OUT.write_text("\n".join(out).lstrip() + "\n", encoding="utf-8")
     HYPHENS.write_text("# Hyphens kept at a line end\n\nBy scripts/layout.py: check each on the scan; a word to join goes in "
                        "JOIN.\n\n" + "".join(f"- {w}\n" for w in sorted(set(KEPT))), encoding="utf-8")

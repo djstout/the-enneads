@@ -38,7 +38,7 @@ phone or e-reader, or print it.
 | File | Description |
 |---|---|
 | [**EPUB**](https://github.com/djstout/the-enneads/releases/latest/download/The.Enneads.epub) | For a phone, tablet or e-reader: Apple Books, KOReader, Kobo, Moon+ Reader, ReadEra, Thorium and others. This is the edition at its best. |
-| [**PDF**](https://github.com/djstout/the-enneads/releases/latest/download/The.Enneads.pdf) | For a computer, or for printing: 1,040 pages at 6 × 9 inches, with every link working. |
+| [**PDF**](https://github.com/djstout/the-enneads/releases/latest/download/The.Enneads.pdf) | For a computer, or for printing: 1,041 pages at 6 × 9 inches, with every link working. |
 | [**MOBI**](https://github.com/djstout/the-enneads/releases/latest/download/The.Enneads.mobi) | For a Kindle: its web browser downloads this file straight to the Kindle (a Kindle's browser will not download an EPUB). It reads like the EPUB. |
 
 ### The original book

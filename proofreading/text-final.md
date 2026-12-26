@@ -3,7 +3,7 @@
 # Porphyry: On the Life of Plotinus and the Arrangement of His Work
 {subtitle} (Plotinus born A.D. 205 in Egypt, at Lycopolis according to Eunapius, died near Rome A.D. 270.)
 {section} 1
-I. Plotinus, the philosopher our contemporary, seemed ashamed of being in the body.
+Plotinus, the philosopher our contemporary, seemed ashamed of being in the body.
 So deeply-rooted was this feeling that he could never be induced to tell of his ancestry, his parentage or his birthplace.
 He showed, too, an unconquerable reluctance to sit to a painter or a sculptor, and when Amelius persisted in urging him to allow of a portrait being made he asked him, “Is it not enough to carry about this image in which nature has enclosed us? Do you really think I must also consent to leave, as a desirable spectacle to posterity, an image of the image?”
 In view of this determined refusal Amelius brought his friend Carterius, the best artist of the day, to the Conferences, which were open to every comer, and saw to it that by long observation of the philosopher he caught his most striking personal traits. From the impressions thus stored in mind the artist drew a first sketch; Amelius made various suggestions towards bringing out the resemblance, and in this way, without the knowledge of Plotinus, the genius of Carterius gave us a life-like portrait.
@@ -70,7 +70,7 @@ Plotinus had given no titles to these treatises; everybody headed them for himse
 having parts and the undisparted Existent (IV. 1).
 These are the twenty-one treatises which, as I have said, Plotinus had already written, by his fifty-ninth year, when I first came to him.
 {section} 5
-5. I had been, it is true, in Rome a little before this tenth year of Galienus, but at that time Plotinus was taking a summer holiday, engaging merely in conversation with his friends. After coming to know him I passed six years in close relation with him. Many questions were threshed out in the Conferences of those six years and, under persuasion from Amelius and myself, he composed two treatises to establish:—
+I had been, it is true, in Rome a little before this tenth year of Galienus, but at that time Plotinus was taking a summer holiday, engaging merely in conversation with his friends. After coming to know him I passed six years in close relation with him. Many questions were threshed out in the Conferences of those six years and, under persuasion from Amelius and myself, he composed two treatises to establish:—
 
 <!-- Page 18 -->
 
@@ -993,7 +993,7 @@ The symmetry of being accordant with each other? But there may be accordance or 
 Then again, all the virtues are a beauty of the soul, a beauty authentic beyond any of these others; but how does symmetry enter here? The soul, it is true, is not a simple unity, but still its virtue cannot have the symmetry of size or of number: what standard of measurement could preside over the compromise or the coalescence of the soul’s faculties or purposes?
 Finally, how by this theory would there be beauty in the Intellectual-Principle, essentially the solitary?
 {section} 2
-2. Let us, then, go back to the source, and indicate at once the Principle that bestows beauty on material things.
+Let us, then, go back to the source, and indicate at once the Principle that bestows beauty on material things.
 Undoubtedly this Principle exists; it is something that is perceived at the first glance, something which the soul names as from an ancient knowledge and, recognising, welcomes it, enters into unison with it.
 But let the soul fall in with the Ugly and at once it shrinks within itself, denies the thing, turns away from it, not accordant, resenting it.
 Our interpretation is that the soul—by the very truth of its nature, by its affiliation to the noblest Existents in the hierarchy of Being—
@@ -1877,7 +1877,7 @@ VI. 9, 11. The Soul restored to Likeness goes to its Like and holds of the Supre
 # The Third Ennead
 ## First Tractate: Fate
 {section} 1
-I. In the two orders of things—those whose existence is that of process and those in whom it is Authentic Being—there is a variety of possible relation to Cause.
+In the two orders of things—those whose existence is that of process and those in whom it is Authentic Being—there is a variety of possible relation to Cause.
 Cause might conceivably underly all the entities in both orders or none in either. It might underly some, only, in each order, the others being causeless. It might, again, underly the Realm of Process universally while in the Realm of Authentic Existence some things were caused, others not, or all were causeless. Conceivably, on the other hand, the Authentic Existents are all caused while in the Realm of Process some things are caused and others not, or all are causeless.
 Now, to begin with the Eternal Existents:—
 The Firsts among these, by the fact that they are Firsts, cannot be referred to outside Causes; but all such (Eternals) as depend upon those Firsts may be admitted to derive their Being from them.
@@ -1984,7 +1984,7 @@ In the action of our Souls all that is done of their own motion in the light of 
 But all our best is of our own doing: such is our nature as long as we remain detached. The wise and good do perform acts; their right action is the expression of their own power: in the others it comes in the breathing spaces when the passions are in abeyance; but it is not that they draw this occasional wisdom from outside themselves; simply, they are for the time being unhindered.
 ## Second Tractate: Providence: First Treatise
 {section} 1
-I. To make the existence and coherent structure of this Universe depend upon automatic activity and upon chance is against all good sense.
+To make the existence and coherent structure of this Universe depend upon automatic activity and upon chance is against all good sense.
 Such a notion could be entertained only where there is neither intelligence nor even ordinary perception; and reason enough has been urged against it, though none is really necessary.
 But there is still the question as to the process by which the individual things of this sphere have come into being, how they were made.
 Some of them seem so undesirable as to cast doubts upon a Universal Providence; and we find, on the one hand, the denial of any controlling power, on the other the belief that the Kosmos is the work of an evil creator.
@@ -2228,7 +2228,7 @@ The explanation, also, would take away all power in the Universe from Souls, eve
 And, further—unless all Reason-Principles are Souls—why should some be souls and others exclusively Reason-Principles when the All is itself a Soul?
 ## Third Tractate: On Providence: Second Treatise
 {section} 1
-I. What is our answer?
+What is our answer?
 All events and things, good and evil alike, are included under the Universal Reason-Principle of which they are parts—strictly “included” for this Universal Idea does not engender them but encompasses them.
 The Reason-Principles are acts or expressions of a Universal Soul; its parts (i.e. events good and evil) are expressions of these Soul-parts.
 This unity, Soul, has different parts; the Reason-Principles, correspondingly, will also have their parts, and so, too, will the ultimates of the system, all that they bring into being.
@@ -2330,7 +2330,7 @@ Some Existents (Absolute Unity and Intellectual-Principle) remain at rest while 
 What does this imply?
 Everything the Soul engenders down to this point (of sheer lifelessness) comes into being shapeless, and takes form by orientation towards its author and supporter: therefore (and even more certainly) the thing engendered on the further side can be no image of the Soul, since it is not even alive; it must be an utter Indetermination. No doubt even in things of the nearer order there was indetermination, but within a form; they were undetermined not utterly but only in contrast with their perfect state: at this extreme point we have the utter lack of determination. Let it be raised to its highest degree and it becomes body by taking such shape as serves its scope; then it becomes the recipient of its author and sustainer: this presence in body is the only example of the boundaries of Higher Existents running into the boundary of the Lower.
 {section} 2
-2. It is of this Soul especially that we read “All Soul has care for the Soulless”—though the several Souls thus care in their own degree and
+It is of this Soul especially that we read “All Soul has care for the Soulless”—though the several Souls thus care in their own degree and
 
 <!-- Page 1059 -->
 
@@ -2406,7 +2406,7 @@ If the Soul returns to this Sphere it finds itself under the same Spirit or a ne
 The Universal circuit is like a breeze, and the voyager, still or stirring, is carried forward by it. He has a hundred varied experiences, fresh sights, changing circumstances, all sorts of events. The vessel itself furnishes incident, tossing as it drives on. And the voyager also acts of himself in virtue of that individuality which he retains because he is on the vessel in his own person and character. Under identical circumstances individuals answer very differently in their movements and acts: hence it comes about that, be the occurrences and conditions of life similar or dissimilar, the result may differ from man to man, as on the other hand a similar result may be produced by dissimilar conditions: this (personal answer to incident) it is that constitutes destiny.
 ## Fifth Tractate: On Love
 {section} 1
-I. What is Love? A God, a Celestial Spirit, a state of mind? Or is it, perhaps, sometimes to be thought of as a God or Spirit and sometimes merely as an experience? And what is it essentially in each of these respects?
+What is Love? A God, a Celestial Spirit, a state of mind? Or is it, perhaps, sometimes to be thought of as a God or Spirit and sometimes merely as an experience? And what is it essentially in each of these respects?
 These important questions make it desirable to review prevailing opinions on the matter, the philosophical treatment it has received and, especially, the theories of the great Plato who has many passages dealing with Love, from a point of view entirely his own.
 Plato does not treat of it as simply a state observed in Souls; he also makes it a Spirit-being so that we read of the birth of Eros, under definite circumstances and by a certain parentage.
 Now everyone recognises that the emotional state for which we make this “Love” responsible rises in souls aspiring to be knit in the closest union with some beautiful object, and that this aspiration takes two forms, that of the good whose devotion is for beauty itself, and that other which seeks its consummation in some vile act. But this generally admitted distinction opens a new question: we need a philosophical investigation into the origin of the two phases.
@@ -2546,7 +2546,7 @@ It is said then to spring from Poverty and Possession in the sense that Lack and
 Thus Love is at once, in some degree a thing of Matter and at the same time a Celestial, sprung of the Soul; for Love lacks its Good but, from its very birth, strives towards It.
 ## Sixth Tractate: The Impassivity of the Unembodied
 {section} 1
-I. In our theory, feelings are not states; they are action upon experience, action accompanied by judgment: the states, we hold, are seated elsewhere; they may be referred to the vitalised body; the judgment resides in the Soul, and is distinct from the state—for, if it is not distinct, another judgment is demanded, one that is distinct, and, so, we may be sent back for ever.
+In our theory, feelings are not states; they are action upon experience, action accompanied by judgment: the states, we hold, are seated elsewhere; they may be referred to the vitalised body; the judgment resides in the Soul, and is distinct from the state—for, if it is not distinct, another judgment is demanded, one that is distinct, and, so, we may be sent back for ever.
 Still, this leaves it undecided whether in the act of judgment the judging faculty does or does not take to itself something of its object.
 If (as is sometimes asserted) the judging faculty does actually receive an imprint, then it partakes of the state—though what are called the Impressions may be of quite another nature than is supposed; they may be like Thought, that is to say they may be acts rather than states; there may be, here too, awareness without participation.
 For ourselves, it could never be in our system—or in our liking—to bring the Soul down to participation in such modes and modifications as the warmth and cold of material frames.
@@ -3073,7 +3073,7 @@ Well—in the play of this very moment am I engaged in the act of Contemplation?
 Yes; I and all that enter this play are in Contemplation: our play aims at Vision; and there is every reason to believe that child or man, in sport or earnest, is playing or working only towards Vision, that every act is an effort towards Vision; the compulsory act, which tends rather to bring the Vision down to outward things, and the act thought of as voluntary, less concerned with the outer, originate alike in the effort towards Vision.
 The case of Man will be treated later on: let us speak, first, of the earth and of the trees and vegetation in general, asking ourselves what is the nature of Contemplation in them, how we relate to any Contemplative activity the labour and productiveness of the earth, how Nature, held to be devoid of reason and even of conscious representation, can either harbour Contemplation or produce by means of the Contemplation which it does not possess.
 {section} 2
-2. There is, obviously, no question here of hands or feet, of any implement borrowed or inherent: Nature needs simply the Matter which it is to work upon and bring under Form; its productivity cannot depend upon mechanical operation. What driving or hoisting goes to produce all that variety of colour and pattern?
+There is, obviously, no question here of hands or feet, of any implement borrowed or inherent: Nature needs simply the Matter which it is to work upon and bring under Form; its productivity cannot depend upon mechanical operation. What driving or hoisting goes to produce all that variety of colour and pattern?
 The wax-workers, whose methods have been cited as parallel to the creative act of Nature, are unable to make colours; all they can do is to impose upon their handicraft colours taken from elsewhere. None the less there is a parallel which demands attention: in the case of workers in such arts there must be something locked up within themselves, an efficacy not going out from them and yet guiding their hands in all their creation; and this observation should have indicated a similar phenomenon in Nature; it should be clear that this indwelling efficacy, which makes without hands, must exist in Nature, no less than in the craftsman—
 
 <!-- Page 1133 -->
@@ -3254,7 +3254,7 @@ The Source of all this cannot be an Intellect; nor can it be an abundant power: 
 These are very near to the un-needing, to that which has no need of Knowing, they have abundance and intellection authentically, as being the first to possess. But, there is That before them which neither needs nor possesses anything, since, needing or possessing anything else, it would not be what it is—The Good.
 ## Ninth Tractate: Detached Considerations
 {section} 1
-I. “The Intellectual-Principle” (= the Divine Mind)—we read (in the Timæus)—“looks upon the Ideas indwelling in that Being which is the Essentially Living (= according to Plotinus, the Intellectual Realm), and then”—the text proceeds—“the Creator judged that all the content of that essentially living Being must find place in this lower universe also.”
+“The Intellectual-Principle” (= the Divine Mind)—we read (in the Timæus)—“looks upon the Ideas indwelling in that Being which is the Essentially Living (= according to Plotinus, the Intellectual Realm), and then”—the text proceeds—“the Creator judged that all the content of that essentially living Being must find place in this lower universe also.”
 Are we meant to gather that the Ideas came into being before the Intellectual-Principle so that it “sees them” as previously existent?
 The first step is to make sure whether the “Living Being” of the text is to be distinguished from the Intellectual-Principle as another thing than it.
 It might be argued that the Intellectual-Principle is the Contemplator and therefore that the Living-Being contemplated is not the Intellectual-Principle but must be described as the Intellectual Object so that the Intellectual-Principle must possess the Ideal realm as something outside of itself.
@@ -3276,7 +3276,7 @@ It is possible that in one aspect the Intellectual-Principle is the principle of
 The entities thus particularised from the unity are products of the Intellectual-Principle which thus would be, to that extent, the separating agent. On the other hand it remains in itself, indivisible; division begins with its offspring which, of course, means with Souls: and thus a Soul—with its particular Souls—may be the separative principle.
 This is what is conveyed where we are told that the separation is the work of the third Principle and begins within the Third: for to this Third belongs the discursive reasoning which is no function of the Intellectual-Principle but characteristic of its secondary, of Soul, to which precisely, divided by its own Kind, belongs the Act of division.
 {section} 2
-2. . . . For in any one science the reduction of the total of knowledge into its separate propositions does not shatter its unity, chipping it into unrelated fragments; in each distinct item is latent the entire body of the science, an integral thing in its highest Principle and its last detail: and similarly a man must so discipline himself that the first Principles of his Being are also his completions, are totals, that all be pointed towards the loftiest phase of the Nature: when a man has become this unity in the best, he is in that other realm; for it is by this highest within himself, made his own, that he holds to the Supreme.
+. . . For in any one science the reduction of the total of knowledge into its separate propositions does not shatter its unity, chipping it into unrelated fragments; in each distinct item is latent the entire body of the science, an integral thing in its highest Principle and its last detail: and similarly a man must so discipline himself that the first Principles of his Being are also his completions, are totals, that all be pointed towards the loftiest phase of the Nature: when a man has become this unity in the best, he is in that other realm; for it is by this highest within himself, made his own, that he holds to the Supreme.
 At no point did the All-Soul come into Being: it never arrived, for it never knew place; what happens is that body, neighbouring with it, participates in it: hence Plato does not place Soul in body but body in Soul. The others, the secondary Souls, have a point of departure—they come from the All-Soul—and they have a place into which to descend and in which to change to and fro, a place, therefore, from which to ascend: but this All-Soul is for ever Above, resting in that Being in which it holds its existence as Soul and followed, as next, by the Universe or, at least, by all beneath the sun.
 The partial Soul is illuminated by moving towards the Soul above it; for on that path it meets Authentic Existence. Movement towards the lower is towards non-Being: and this is the step it takes when it is set on self; for by willing towards itself it produces its lower, an
 
@@ -3321,7 +3321,7 @@ All thinking and knowing must, here, be eliminated: the addition introduces depr
 # The Second Ennead
 ## First Tractate: On the Kosmos or On the Heavenly System
 {section} 1
-I. We hold that the ordered universe, in its material mass, has existed for ever and will for ever endure: but simply to refer this perdurance to the Will of God, however true an explanation, is utterly inadequate.
+We hold that the ordered universe, in its material mass, has existed for ever and will for ever endure: but simply to refer this perdurance to the Will of God, however true an explanation, is utterly inadequate.
 The elements of this sphere change; the living beings of earth pass away; only the Ideal-form (the species) persists: possibly a similar process obtains in the All.
 The Will of God is able to cope with the ceaseless flux and escape of body stuff by ceaselessly reintroducing the known forms in new substances, thus ensuring perpetuity not to the particular item but to the unity of idea: now, seeing that objects of this realm possess no more than duration of form, why should celestial objects, and the celestial system itself, be distinguished by duration of the particular entity?
 Let us suppose this persistence to be the result of the all-inclusiveness of the celestial and universal—with its consequence, the absence of any outlying matter into which change could take place or which could break in and destroy.
@@ -3405,7 +3405,7 @@ Supposing it does not possess the solidity of the three dimensions, it has that 
 But, in sum, do we abandon the teaching that all the elements enter into the composition of every living thing?
 For this sphere, no: but to lift clay into the heavens is against nature, contrary to the laws of her ordaining: it is difficult, too, to think of that swiftest of circuits bearing along earthly bodies in its course—nor could such material conduce to the splendour and white glint of the celestial fire.
 {section} 7
-7. We can scarcely do better, in fine, than follow Plato.
+We can scarcely do better, in fine, than follow Plato.
 Thus:—
 In the universe as a whole there must necessarily be such a degree of solidity, that is to say, of resistance, as will ensure that the earth, set in the centre, be a sure footing and support to the living beings moving over it, and inevitably communicate something of its own density to them: the earth will possess coherence by its own unaided quality, but visibility by the presence of fire: it will contain water against the dryness which would prevent the cohesion of its particles; it will hold air to lighten its bulky matters; it will be in contact with the celestial fire—not as being a member of the sidereal system but by the simple fact that the fire there and our earth both belong to the ordered universe so that something of the earth is taken up by the fire as something of the fire by the earth and something of everything by everything else.
 This borrowing, however, does not mean that the one thing taking-up
@@ -3434,7 +3434,7 @@ In sum, then, no outside body is necessary to the heavens to ensure their perman
 + recognise that the changes that take place in bodies here represent a slipping-away from the being (a phenomenon not incident to the celestial sphere) and take place at the dictate of a Principle not dwelling in the higher regions, one not powerful enough to ensure the permanence of the existences in which it is exhibited, one which in its coming into being and in its generative act is but an imitation of an antecedent Kind, and, as we have shown, cannot at every point possess the unchangeable identity of the Intellectual Realm.
 ## Second Tractate: The Heavenly Circuit
 {section} 1
-I. But whence that circular movement?
+But whence that circular movement?
 In imitation of the Intellectual-Principle.
 And does this movement belong to the material part or to the Soul? Can we account for it on the ground that the Soul has itself at once for centre and for the goal to which it must be ceaselessly moving; or that, being self-centred it is not of unlimited extension (and consequently must move ceaselessly to be omnipresent), and that its revolution carries the material mass with it?
 If the Soul had been the moving power (by any such semi-physical action) it would be so no longer; it would have accomplished the act of moving and have brought the universe to rest; there would be an end of this endless revolution.
@@ -3512,7 +3512,7 @@ More absurdly still, some of them are supposed to be malicious and others to be 
 + definite nature but vary according to their angles of aspect; a star is kindly when it sees one of its fellows but changes at sight of another: and there is even a distinction to be made in the seeing as it occurs in this figure or in that. Lastly, all acting together, the fused influence is different again from that of each single star, just as the blending of distinct fluids gives a mixture unlike any of them.
 Since these opinions and others of the same order are prevalent, it will be well to examine them carefully one by one, beginning with the fundamental question:—
 {section} 2
-2. Are these planets to be thought of as soulless or unsouled?
+Are these planets to be thought of as soulless or unsouled?
 Suppose them, first, to be without Soul.
 In that case they can purvey only heat or cold—if cold from the stars can be thought of—that is to say, any communication from them will affect only our bodily nature, since all they have to communicate to us is merely corporeal. This implies that no considerable change can be caused in the bodies affected since emanations merely corporeal cannot differ greatly from star to star, and must, moreover, blend upon earth into one collective resultant: at most the differences would be such as depend upon local position, upon nearness or farness with regard to the centre of influence. This reasoning, of course, is as valid of any cold emanation there may be as of the warm.
 Now, what is there in such corporeal action to account for the various classes and kinds of men, learned and illiterate, scholars as against orators, musicians as against people of other professions? Can a power merely physical make rich or poor? Can it bring about such conditions as in no sense depend upon the interaction of corporeal elements? Could it, for example, bring a man such and such a brother, father, son, or wife, give him a stroke of good fortune at a particular moment, or make him generalissimo or king?
@@ -3922,7 +3922,7 @@ For in Matter we have no mere absence of means or of strength; it is utter desti
 The Matter in the Intellectual Realm is an Existent, for there is nothing previous to it except the Beyond-Existence; but what precedes the Matter of this sphere is Existence; by its alienism in regard to the beauty and good of Existence, Matter is therefore a non-existent.
 ## Fifth Tractate: On Potentiality and Actuality
 {section} 1
-I. A distinction is made between things existing actually and things existing potentially; a certain Actuality, also, is spoken of as a really existent entity. We must consider what content there is in these terms.
+A distinction is made between things existing actually and things existing potentially; a certain Actuality, also, is spoken of as a really existent entity. We must consider what content there is in these terms.
 Can we distinguish between Actuality (an absolute, abstract Principle) and the state of being-in-act? And if there is such an Actuality, is this itself in Act, or are the two quite distinct so that this actually existent thing need not be, itself, an Act?
 It is indubitable that Potentiality exists in the Realm of Sense: but does the Intellectual Realm similarly include the potential or only the actual? and if the potential exists there, does it remain merely potential for ever? And, if so, is this resistance to actualisation due to its being precluded (as a member of the Divine or Intellectual world) from time-processes?
 First we must make clear what potentiality is.
@@ -4004,7 +4004,7 @@ If Matter is to be kept as the unchanging substratum, we must keep it as Matter:
 
 ## Sixth Tractate: Quality and Form-Idea
 {section} 1
-I. Are not Being and Reality (to on and he ousia) distinct; must we not envisage Being as the substance stripped of all else, while Reality is this same thing, Being, accompanied by the others—Movement, Rest, Identity, Difference—so that these are the specific constituents of Reality?
+Are not Being and Reality (to on and he ousia) distinct; must we not envisage Being as the substance stripped of all else, while Reality is this same thing, Being, accompanied by the others—Movement, Rest, Identity, Difference—so that these are the specific constituents of Reality?
 The universal fabric, then, is Reality in which Being, Movement, and so on are separate constituents.
 Now Movement has Being (not essentially but) as an accident and therefore should have Reality as an accident; or is it something serving to the completion of Reality?
 No: Movement is a Reality; everything in the Supreme is a Reality.
@@ -4129,7 +4129,7 @@ True; but there is the common fact of diminution. There is colour with its dimin
 But, the phenomenon is more easily explained by the example of things of wide variety. Take mountains dotted with houses, woods and other land-marks; the observation of each detail gives us the means of calculating, by the single objects noted, the total extent covered: but, where no such detail of form reaches us, our vision, which deals with detail, has not the means towards the knowledge of the whole by measurement of any one clearly discerned magnitude. This applies even to objects of vision close at hand: where there is variety and the eye sweeps over all at one glance so that the forms are not all caught, the total appears the less in proportion to the detail which has escaped the eye; observe each single point and then you can estimate the volume precisely. Again, magnitudes of one colour and unbroken form trick the sense of quantity: the vision can no longer estimate by the particular; it slips away, not finding the stand-by of the difference between part and part.
 It was the detail that prevented a near object deceiving our sense of magnitude: in the case of the distant object, because the eye does not pass stage by stage through the stretch of intervening space so as to note its forms, therefore it cannot report the magnitude of that space.
 {section} 2
-2. The explanation by lesser angle of vision has been elsewhere dismissed; one point, however, we may urge here.
+The explanation by lesser angle of vision has been elsewhere dismissed; one point, however, we may urge here.
 Those attributing the reduced appearance to the lesser angle occupied allow by their very theory that the unoccupied portion of the eye still sees something beyond or something quite apart from the object of vision, if only air-space.
 Now consider some very large object of vision, that mountain for example. No part of the eye is unoccupied; the mountain adequately fills it so that it can take in nothing beyond, for the mountain as seen either corresponds exactly to the eye-space or stretches away out of range to right and to left. How does the explanation by lesser angle of vision hold good in this case, where the object still appears smaller, far, than it is and yet occupies the eye entire?
 
@@ -4139,7 +4139,7 @@ Or look up to the sky and no hesitation can remain. Of course we cannot take in 
 ## Ninth Tractate: Against Those That Affirm the Creator of the Kosmos and the Kosmos Itself to Be Evil
 {subtitle} [Generally Quoted as “Against the Gnostics”]
 {section} 1
-I. We have seen elsewhere that the Good, the Principle, is simplex, and, correspondingly, primal—for the secondary can never be simplex—that it contains nothing: that it is an integral Unity.
+We have seen elsewhere that the Good, the Principle, is simplex, and, correspondingly, primal—for the secondary can never be simplex—that it contains nothing: that it is an integral Unity.
 Now the same Nature belongs to the Principle we know as The One. Just as the goodness of The Good is essential and not the outgrowth of some prior substance so the Unity of The One is its essential.
 Therefore:—
 When we speak of The One and when we speak of The Good we must recognise an Identical Nature; we must affirm that they are the same—not, it is true, as venturing any predication with regard to that (unknowable) Hypostasis but simply as indicating it to ourselves in the best terms we find.
@@ -4504,7 +4504,7 @@ The nature, at once divisible and indivisible, which we affirm to be soul has no
 To have penetrated this idea is to know the greatness of the soul and its power, the divinity and wonder of its being, as a nature transcending the sphere of Things.
 Itself devoid of mass, it is present to all mass: it exists here and yet is There, and this not in distinct phases but with unsundered identity: thus it is “parted and not parted,” or, better, it has never known partition, never become a parted thing, but remains a self-gathered integral, and is “parted among bodies” merely in the sense that bodies, in virtue of their own sundered existence, cannot receive it unless in some partitive mode; the partition, in other words, is an occurrence in body not in soul.
 {section} 2
-2. It can be demonstrated that soul must necessarily be of just this nature, and that there can be no other soul than such a being, one neither wholly partible but both at once.
+It can be demonstrated that soul must necessarily be of just this nature, and that there can be no other soul than such a being, one neither wholly partible but both at once.
 
 <!-- Page 2017 -->
 
@@ -5336,7 +5336,7 @@ To both taken together. For as things change their relations, and as any one thi
 But what power? That of causation or of indication?
 To this double thing—the particular configuration of particular beings—there accrues often the two-fold power, that of causation and that of indication, but sometimes only that of indication. Thus we are obliged to attribute powers both to the configuration and to the beings entering into them. In mime dancers each of the hands has its own power, and so with all the limbs; the relative positions have much power; and, for a third power, there is that of the accessories and concomitants; underlying the action of the performers’ limbs, there are such items as the clutched fingers and the muscles and veins following suit.
 {section} 35
-35. But we must give some explanation of these powers. The matter requires a more definite handling. How can there be a difference of power between one triangular configuration and another?
+But we must give some explanation of these powers. The matter requires a more definite handling. How can there be a difference of power between one triangular configuration and another?
 How can there be the exercise of power from man to man; under what law, and within what limits?
 The difficulty is that we are unable to attribute causation either to the bodies of the heavenly beings or to their wills: their bodies are
 
@@ -5601,7 +5601,7 @@ This absurdity shows that the hypothesis contains a contradiction which naturall
 
 ## Sixth Tractate: Perception and Memory
 {section} 1
-I. Perceptions are no imprints, we have said, are not to be thought of as seal-impressions on soul or mind: accepting this statement, there is one theory of memory which must be definitely rejected.
+Perceptions are no imprints, we have said, are not to be thought of as seal-impressions on soul or mind: accepting this statement, there is one theory of memory which must be definitely rejected.
 Memory is not to be explained as the retaining of information in virtue of the lingering of an impression which in fact was never made; the two things stand or fall together; either an impression is made upon the mind and lingers when there is remembrance, or, denying the impression, we cannot hold that memory is its lingering. Since we reject equally the impression and the retention we are obliged to seek for another explanation of perception and memory, one excluding the notions that the sensible object striking upon soul or mind makes a mark upon it, and that the retention of this mark is memory.
 If we study what occurs in the case of the most vivid form of perception, we can transfer our results to the other cases, and so solve our problem.
 In any perception we attain by sight, the object is grasped there where it lies in the direct line of vision; it is there that we attack it; there, then, the perception is formed; the mind looks outward; this is ample proof that it has taken and takes no inner imprint, and does not see in virtue of some mark made upon it like that of the ring on the wax; it need not look outward at all if, even as it looked, it already held the image of the object, seeing by virtue of an impression made upon itself. It includes with the object the interval, for it tells at what distance the vision takes place: how could it see as outlying an impression within itself, separated by no interval from itself? Then, the point of magnitude: how could the mind, on this hypothesis, define the external size of the object or perceive that it has any—the magnitude of the sky, for instance, whose stamped imprint would be too vast for it to contain? And, most convincing of all, if to see is to accept imprints
@@ -5954,7 +5954,7 @@ To this power we cannot impute any halt, any limit of jealous grudging; it must 
 There is, besides, no principle that can prevent anything from partaking, to the extent of its own individual receptivity, in the Nature of Good. If therefore Matter has always existed, that existence is enough to ensure its participation in the being which, according to each receptivity, communicates the supreme good universally: if on the contrary, Matter has come into being as a necessary sequence of the causes preceding it, that origin would similarly prevent it standing apart from the scheme as though it were out of reach of the principle to whose grace it owes its existence.
 In sum: The loveliness that is in the sense-realm is an index of the nobleness of the Intellectual sphere, displaying its power and its goodness alike: and all things are for ever linked; the one order Intellectual in its being, the other of sense; one self-existent, the other eternally taking its being by participation in that first, and to the full of its power reproducing the Intellectual nature.
 {section} 7
-7. The Kind, then, with which we are dealing is twofold, the Intellectual against the sensible: better for the soul to dwell in the Intellectual, but, given its proper nature, it is under compulsion to participate in the sense-realm also. There is no grievance in its not being, through and through, the highest; it holds mid-rank among the authentic existences, being of divine station but at the lowest extreme of the Intellectual and skirting the sense-known nature; thus, while it communicates to this realm something of its own store, it absorbs in turn whenever—instead of employing in its government only its safeguarded phase—it plunges in an excessive zeal to the very midst of its chosen sphere;
+The Kind, then, with which we are dealing is twofold, the Intellectual against the sensible: better for the soul to dwell in the Intellectual, but, given its proper nature, it is under compulsion to participate in the sense-realm also. There is no grievance in its not being, through and through, the highest; it holds mid-rank among the authentic existences, being of divine station but at the lowest extreme of the Intellectual and skirting the sense-known nature; thus, while it communicates to this realm something of its own store, it absorbs in turn whenever—instead of employing in its government only its safeguarded phase—it plunges in an excessive zeal to the very midst of its chosen sphere;
 
 <!-- Page 2164 -->
 
@@ -6047,7 +6047,7 @@ THE translator desires to acknowledge the generous help afforded him by Mr. E. R
 # The Fifth Ennead
 ## First Tractate: The Three Initial Hypostases
 {section} 1
-I. What can it be that has brought the souls to forget the father, God, and, though members of the Divine and entirely of that world, to ignore at once themselves and It?
+What can it be that has brought the souls to forget the father, God, and, though members of the Divine and entirely of that world, to ignore at once themselves and It?
 The evil that has overtaken them has its source in self-will, in the entry into the sphere of process, and in the primal differentiation with the desire for self ownership. They conceived a pleasure in this freedom and largely indulged their own motion; thus they were hurried down the wrong path, and in the end, drifting further and further, they came to lose even the thought of their origin in the Divine. A child wrenched young from home and brought up during many years at a distance will fail in knowledge of its father and of itself: the souls, in the same way, no longer discern either the divinity or their own nature; ignorance of their rank brings self-depreciation; they misplace their respect, honouring everything more than themselves; all their awe and admiration is for the alien, and, clinging to this, they have broken apart, as far as a soul may, and they make light of what they have deserted; their regard for the mundane and their disregard of themselves bring about their utter ignoring of the divine.
 Admiring pursuit of the external is a confession of inferiority; and nothing thus holding itself inferior to things that rise and perish, nothing counting itself less honourable and less enduring than all else it admires could ever form any notion of either the nature or the power of God.
 A double discipline must be applied if human beings in this pass are to be reclaimed, and brought back to their origins, lifted once more towards the Supreme and One and First.
@@ -6214,7 +6214,7 @@ There exists, thus, a life, as it were, of huge extension, a total in which each
 (See end of Section I)
 ## Third Tractate: The Knowing Hypostases and the Transcendent
 {section} 1
-I. Are we to think that a being knowing itself must contain diversity, that self-knowledge can be affirmed only when some one phase of the self perceives other phases, and that therefore an absolutely simplex entity would be equally incapable of introversion and of self-awareness?
+Are we to think that a being knowing itself must contain diversity, that self-knowledge can be affirmed only when some one phase of the self perceives other phases, and that therefore an absolutely simplex entity would be equally incapable of introversion and of self-awareness?
 No: a being that has no parts or phases may have this consciousness; in fact there would be no real self-knowing in an entity presented as knowing itself in virtue of being a compound—some single element in
 
 <!-- Page 3029 -->
@@ -6517,7 +6517,7 @@ And if this is all things, that must be above and outside of all, and, so, must 
 + existing independently of sense: on the contrary, it actually is the things it knows: the ideas constituting them it has not borrowed: whence could it have taken them? No: it exists here together with the things of the universe, identical with them, making a unity with them; and the collective knowledge (in the divine mind) of the immaterial is the universe of things.
 ## Fifth Tractate: That the Intellectual Beings Are Not Outside the Intellectual-Principle: and on the Nature of the Good
 {section} 1
-I. The Intellectual Principle, the veritably and essentially intellective, can this be conceived as ever falling into error, ever failing to think reality?
+The Intellectual Principle, the veritably and essentially intellective, can this be conceived as ever falling into error, ever failing to think reality?
 Assuredly no: it would no longer be intelligent and therefore no longer Intellectual-Principle: it must know unceasingly and never forget; and its knowledge can be no guess-work, no hesitating assent, no acceptance of an alien report. Nor can it call on demonstration or, if we are told it may at times act by this method, at least there must be something patent to it in virtue of its own nature. In actual fact reason tells us that all its knowledge is thus inherent to it, for there is no means by which to distinguish between the spontaneous knowledge and the other. But, in any case, some knowledge, it is conceded, is inherent to it. Whence are we to understand the certainty of this knowledge to come to it or how do its objects carry the conviction of their reality?
 Consider sense-knowledge: its objects seem most patently certified, yet the doubt returns whether the apparent reality may not lie in the states of the percipient rather than in the material before him; the decision demands intelligence or reasoning. Besides, even granting that what the senses grasp is really contained in the objects, none the less what is thus known by the senses is an image: sense can never grasp the thing itself; this remains for ever outside.
 
@@ -6590,7 +6590,7 @@ Its definition, in fact, could be only “the indefinable”: what is not a thin
 
 + designation, a mere aid to enquiry, was never intended for more than a preliminary affirmation of absolute simplicity to be followed by the rejection of even that statement: it was the best that offered, but remains inadequate to express the Nature indicated. For this is a principle not to be conveyed by any sound; it cannot be known on any hearing but, if at all, by vision; and to hope in that vision to see a form is to fail of even that.
 {section} 7
-7. Consider the act of ocular vision:—
+Consider the act of ocular vision:—
 There are two elements here; there is the form perceptible to the sense and there is the medium by which the eye sees that form. This medium is itself perceptible to the eye, distinct from the form to be seen, but the cause of the seeing; it is perceived at the one stroke in that form and on it and hence is not distinguished from it, the eye being held entirely by the illuminated object. When on the contrary this medium presents itself alone it is seen directly—though even then actual sight demands some solid base; there must be something besides the medium which unless embracing some object eludes perception; thus the light inherent to the sun would not be perceived but for the solidity of the mass. If it is objected that the sun is light entire, this would only be a proof of our assertion: no other visible form will contain light which must, then, have no other property than that of visibility, and in fact all other visible objects are something more than light alone.
 So it is with the act of vision in the Intellectual Principle.
 This vision sees, by another light, the objects illuminated by the First Principle: setting itself among them, it sees veritably; declining towards the lower Nature, that upon which the light from above rests, it has less of that vision. Passing over the visible and looking to the medium by which it sees, then it holds the Light and the source of Light.
@@ -6670,7 +6670,7 @@ Thus is revealed to us the Primarily existent, the Good, above all that has bein
 Certainly neither Being nor Beauty springs from evil or from the neutral; the maker, as the more consummate, must surpass the made.
 ## Sixth Tractate: That the Principle Transcending Being Has No Intellectual Act. What Being Has Intellection Primally and What Being Has It Secondarily
 {section} 1
-I. There is a principle having intellection of the external and another having self-intellection and thus further removed from duality.
+There is a principle having intellection of the external and another having self-intellection and thus further removed from duality.
 Even the first mentioned is not without an effort towards the pure unity of which it is not so capable: it does actually contain its object, though as something other than itself.
 In the self-intellective there is not even this distinction of being: self-conversing, the subject is its own object, and thus takes the double form while remaining essentially a unity. The intellection is the more profound for this internal possession of the object.
 This principle is the primally intellective since there can be no intellection without duality in unity. If there is no unity, perceiving principle and perceived object will be different, and the intellection, therefore, not primal: a principle concerned with something external cannot be the primally intellective since it does not possess the object as integrally its own or as itself; if it does possess the object as itself—the condition of true intellection—the two are one. Thus (in order to primal intellection) there must be a unity in duality, while a pure unity with no counterbalancing duality can have no object for its
@@ -6681,7 +6681,7 @@ This principle is the primally intellective since there can be no intellection w
 But the surest way of realising that its nature demands this combination of unity and duality is to proceed upwards from the Soul where the distinction can be made more clearly since the duality is exhibited more obviously.
 We can imagine the Soul as a double light, a lesser corresponding to the soul proper, a purer representing its intellective phase; if now we suppose this intellective light equal to the light which is to be its object, we no longer distinguish between them; the two are recognised as one: we know, indeed, that there are two, but as we see them they have become one: this gives us the relation between the intellective subject and the object of intellection (in the duality and unity required by that primal intellection): in our thought we have made the two into one; but on the other hand the one thing has become two, making itself into a duality at the moment of intellection, or to be more exact, being dual by the fact of intellection and single by the fact that its intellectual object is itself.
 {section} 2
-2. Thus there is the primally intellective and there is that in which intellection has taken another mode; but this indicates that what transcends the primarily intellective has no intellection; for, to have intellection, it must become an Intellectual-Principle, and, if it is to become that, it must possess an intellectual object and, as primarily intellective, it must possess that intellectual object as something within itself.
+Thus there is the primally intellective and there is that in which intellection has taken another mode; but this indicates that what transcends the primarily intellective has no intellection; for, to have intellection, it must become an Intellectual-Principle, and, if it is to become that, it must possess an intellectual object and, as primarily intellective, it must possess that intellectual object as something within itself.
 But it is not inevitable that every intellectual object should both possess the intellective principle in itself and exercise intellection: at that, it would be not merely object but subject as well and, besides, being thus dual, could not be primal: further, the intellectual principle that is to possess the intellectual object could not cohere unless there existed an essence purely intellectual, something which, while standing as intellectual object to the intellectual principle, is in its own essence
 
 <!-- Page 3075 -->
@@ -6824,7 +6824,7 @@ Life, pure, is never a burden; how then could there be weariness There where the
 
 + with it, so that all is one and the essence There is wisdom. If we have failed to understand, it is that we have thought of knowledge as a mass of theorems and an accumulation of propositions, though that is false even for our sciences of the sense-realm. But in case this should be questioned, we may leave our own sciences for the present, and deal with the knowing in the Supreme at which Plato glances where he speaks of “that knowledge which is not a stranger in something strange to it”—though in what sense, he leaves us to examine and declare, if we boast ourselves worthy of the discussion. This is probably our best starting-point.
 {section} 5
-5. All that comes to be, work of nature or of craft, some wisdom has made: everywhere a wisdom presides at a making.
+All that comes to be, work of nature or of craft, some wisdom has made: everywhere a wisdom presides at a making.
 No doubt the wisdom of the artist may be the guide of the work; it is sufficient explanation of the wisdom exhibited in the arts; but the artist himself goes back, after all, to that wisdom in Nature which is embodied in himself; and this is not a wisdom built up of theorems but one totality, not a wisdom consisting of manifold detail co-ordinated into a unity but rather a unity working out into detail.
 Now, if we could think of this as the primal wisdom, we need look no further, since, at that, we have discovered a principle which is neither a derivative nor a “stranger in something strange to it.” But if we are told that, while this Reason-Principle is in Nature, yet Nature itself is its source, we ask how Nature came to possess it; and, if Nature derived it from some other source, we ask what that other source may be; if, on the contrary, the principle is self-sprung, we need look no further: but if (as we assume) we are referred to the Intellectual-Principle we must make clear whether the Intellectual-Principle engendered the wisdom: if we learn that it did, we ask whence: if from itself, then inevitably, it is itself Wisdom.
 The true Wisdom, then (found to be identical with the Intellectual-Principle) is Real Being; and Real Being is Wisdom; it is wisdom that gives value to Real Being; and Being is Real in virtue of its origin in
@@ -7070,7 +7070,7 @@ Professor E. R. Dodds (Birmingham University).
 # The Sixth Ennead
 ## First Tractate: On the Kinds of Being: First Treatise
 {section} 1
-I. Philosophy at a very early stage investigated the number and character of the Existents. Various theories resulted: some declared for one Existent, others for a finite number, others again for an infinite number, while as regards the nature of the Existents—one, numerically finite, or numerically infinite—there was a similar disagreement. These theories, in so far as they have been adequately examined by later workers, may be passed over here; our attention must be directed upon the results of those whose examination has led them to posit on their own account certain well-defined genera.
+Philosophy at a very early stage investigated the number and character of the Existents. Various theories resulted: some declared for one Existent, others for a finite number, others again for an infinite number, while as regards the nature of the Existents—one, numerically finite, or numerically infinite—there was a similar disagreement. These theories, in so far as they have been adequately examined by later workers, may be passed over here; our attention must be directed upon the results of those whose examination has led them to posit on their own account certain well-defined genera.
 These thinkers rejected pure unity on the ground of the plurality observed even in the Intellectual world; they rejected an infinite number as not reconcilable with the facts and as defying knowledge: considering the foundations of being to be “genera” rather than elements strictly so called, they concluded for a finite number. Of these “genera” some found ten, others less, others no doubt more.
 But here again there is a divergence of views. To some the genera are first-principles; to others they indicate only a generic classification of the Existents themselves.
 Let us begin with the well-known tenfold division of the Existents, and consider whether we are to understand ten genera ranged under the common name of Being, or ten categories. That the term Being has not the same sense in all ten is rightly maintained.
@@ -7483,7 +7483,7 @@ What is that which, often taken for Being (for the Existent), is in our view Bec
 + in the sense of belonging to a genus, Something, divided into Being and Becoming; and we must not suppose that Plato took this view. It would be absurd to assign Being to the same genus as non-Being: this would be to make one genus of Socrates and his portrait. The division here (between what has Being and what is in Becoming) means a definite marking-off, a setting asunder, leading to the assertion that what takes the appearance of Being is not Being and implying that the nature of True Being has been quite misapprehended. Being, we are taught, must have the attribute of eternity, must be so constituted as never to belie its own nature.
 This, then, is the Being of which we shall treat, and in our investigation we shall assume that it is not a unity: subsequently we ask leave to say something on the nature of Becoming and on what it is that comes to be, that is, on the nature of the world of Sense.
 {section} 2
-2. In asserting that Being is not a unity we do not mean to imply a definite number of existences; the number may well be infinite: we mean simply that it is many as well as one, that it is, so to speak, a diversified unity, a plurality in unity.
+In asserting that Being is not a unity we do not mean to imply a definite number of existences; the number may well be infinite: we mean simply that it is many as well as one, that it is, so to speak, a diversified unity, a plurality in unity.
 It follows that either the unity so regarded is a unity of genus under which the Existents, involving as they do plurality as well as unity, stand as species; or that while there are more genera than one, yet all are subordinate to a unity; or there may be more genera than one, though no one genus is subordinate to any other, but all with their own subordinates—whether these be lesser genera, or species with individuals for their subordinates—all are elements in one entity, and from their totality the Intellectual realm—that which we know as Being—derives its constitution.
 If this last is the truth, we have here not merely genera, but genera which are at the same time principles of Being. They are genera because they have subordinates—other genera, and successively species and individuals; they are also principles, since from this plurality Being takes its rise, constituted in its entirety from these its elements.
 
@@ -7776,7 +7776,7 @@ In the higher realm Identity and Difference presuppose a unity at once identical
 As for Stability, how can it belong to Matter, which is distorted into every variety of mass, receiving its forms from without, and even with the aid of these forms incapable of offspring?
 This mode of division must accordingly be abandoned.
 {section} 3
-3. How then do we go to work?
+How then do we go to work?
 Let us begin by distinguishing Matter, Form, the Mixture of both, and the Attributes of the Mixture. The Attributes may be subdivided into those which are mere predicates, and those serving also as accidents. The accidents may be either inclusive or included; they may, further, be classified as activities, experiences, consequents.
 Matter will be found common to all substances, not however as a genus, since it has no differentiæ—unless indeed differentiæ be ascribed to it on the ground of its taking such various forms as fire and air.
 It may be held that Matter is sufficiently constituted a genus by the fact that the things in which it appears hold it in common, or in that it presents itself as a whole of parts. In this sense Matter will indeed be a genus, though not in the accepted sense of the term. Matter, we may remark, is also a single element, if the element as such is able to constitute a genus.
@@ -8454,7 +8454,7 @@ It is so with the lesser gods; of many standing in their presence it is often on
 
 ## Sixth Tractate: On Numbers
 {section} 1
-I. It is suggested that multiplicity is a falling away from The Unity, infinity (limitlessness) being the complete departure, an innumerable multiplicity, and that this is why unlimit is an evil and we evil at the stage of multiplicity.
+It is suggested that multiplicity is a falling away from The Unity, infinity (limitlessness) being the complete departure, an innumerable multiplicity, and that this is why unlimit is an evil and we evil at the stage of multiplicity.
 A thing, in fact, becomes a manifold when, unable to remain self-centred, it flows outward and by that dissipation takes extension: utterly losing unity it becomes a manifold since there is nothing to bind part to part; when, with all this outflowing, it becomes something definite, there is a magnitude.
 But what is there so grievous in magnitude?
 Given consciousness, there will be, since the thing must feel its exile, its sundrance from its essence. Everything seeks not the alien but itself; in that outward moving there is frustration or compulsion; a thing most exists not when it takes multiplicity or extension but when it holds to its own being, that is when its movement is inward. Desire towards extension is ignorance of the authentically great, a movement not on the appropriate path but towards the strange; to the possession of the self the way is inward.
@@ -8792,7 +8792,7 @@ The answer is that obviously the unity of our universe must be that of a manifol
 But why should it not be simply a dyad?
 Because neither of the constituents could ever be a pure unity, but at the very least a duality and so progressively (in an endless dualisation). Besides, in that first duality of the hypothesis there would be also movement and rest, Intellect and the life included in Intellect, all-embracing Intellect and life complete. That means that it could not be one Intellect; it must be Intellect agglomerate including all the particular intellects, a thing therefore as multiple as all the Intellects and more so; and the life in it would not be that of one soul but of all the souls with the further power of producing the single souls: it would be the entire living universe containing much besides man; for if it contained only man, man would be alone here.
 {section} 9
-9. Admitted, then—it will be said—for the nobler forms of life; but how can the divine contain the mean, the unreasoning? The mean is
+Admitted, then—it will be said—for the nobler forms of life; but how can the divine contain the mean, the unreasoning? The mean is
 
 <!-- Page 4185 -->
 
@@ -9190,7 +9190,7 @@ Soul dependent upon Intellectual-Principle and Intellectual-Principle upon the G
 
 ## Eighth Tractate: On Free-Will and the Will of the One
 {section} 1
-I. Can there be question as to whether the gods have voluntary action? Or are we to take it that while we may well enquire in the case of men with their combination of powerlessness and hesitating power, the gods must be declared omnipotent, not merely some things but all lying at their nod? Or is power entire, freedom of action in all things, to be reserved to one alone, of the rest some being powerful, others powerless, others again a blend of power and impotence?
+Can there be question as to whether the gods have voluntary action? Or are we to take it that while we may well enquire in the case of men with their combination of powerlessness and hesitating power, the gods must be declared omnipotent, not merely some things but all lying at their nod? Or is power entire, freedom of action in all things, to be reserved to one alone, of the rest some being powerful, others powerless, others again a blend of power and impotence?
 All this must come to the test: we must dare it even of the Firsts and of the All-Transcendent and if we find omnipotence possible work out how far freedom extends. The very notion of power must be scrutinised lest in this ascription we be really making power identical with Essential Act, and even with Act not yet achieved
 But for the moment we may pass over these questions to deal with the traditional problem of freedom of action in ourselves.
 To begin with, what must be intended when we assert that something is in our power; what is the conception here?
@@ -9425,7 +9425,7 @@ As for his “self-containing,” this rightly understood can mean only that all
 When therefore you seek to state or to conceive Him, put all else aside; abstracting all, keep solely to Him; see that you add nothing; be sure that your theory of God does not lessen Him. Even you are able to take contact with Something in which there is no more than That Thing itself to affirm and know, Something which lies away above all and is—it alone—veritably free, subject not even to its own law, solely and essentially That One Thing, while all else is thing and something added.
 ## Ninth Tractate: On the Good, or the One
 {section} 1
-I. It is in virtue of unity that beings are beings.
+It is in virtue of unity that beings are beings.
 This is equally true of things whose existence is primal and of all that are in any degree to be numbered among beings. What could exist at all except as one thing? Deprived of unity, a thing ceases to be what it is called: no army unless as a unity: a chorus, a flock, must be one thing. Even house and ship demand unity, one house, one ship; unity gone neither remains: thus even continuous magnitudes could not exist without an inherent unity; break them apart and their very being is altered in the measure of the breach of unity.
 Take plant and animal; the material form stands a unity; fallen from that into a litter of fragments, the things have lost their being; what was is no longer there; it is replaced by quite other things—as many others, precisely, as possess unity.
 
