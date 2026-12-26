@@ -231,7 +231,7 @@ FIGURE_PLACES = []
 STRUCTURE += FIGURE_PLACES
 # the first word of a part, in capitals and small capitals, as the readings give it -> as printed in title case
 LINE_STARTS = {}
-HAND_LINES = {17: [(0, 23)]}
+HAND_LINES = {17: [(0, 23)], 1257: [(10, 27)]}
 # passages from hand.md set after a page's text: pages missing from the scan ("<!-- Page P:999 -->")
 AFTER_PAGE = {3013}      # PDF page: [(first line, line after)] set from hand.md
 # notes the search does not find by their type: (page) -> the first words of the note's first line (None: no note)

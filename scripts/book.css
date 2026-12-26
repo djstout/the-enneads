@@ -954,3 +954,12 @@ span.toc-orig {
 /* The Philosophy of Plotinus: the epigraph that faces the dedication stands well below it */
 .dedication-page + .epigraph { margin-top: 3em; }
 a.fn-ref sup { font-size: 1em; vertical-align: baseline; line-height: 0; }
+
+/* The Enneads: each volume's dedication, in Irish; the tables of the Note on the Order of the Tractates */
+.dedication-page.gaelic { margin: 2.5em 0 2em 0; }
+.dedication-page.gaelic p { text-align: center; text-indent: 0; margin: 0.2em 0; font-style: italic; }
+.dedication-page.gaelic p.right { text-align: right; margin-top: 0.6em; }
+p.colophon-note { text-align: center; text-indent: 0; font-size: 0.85em; }
+table.order-table { border-collapse: collapse; margin: 0.6em auto; font-size: 0.92em; }
+table.order-table td { padding: 0.1em 0.8em 0.1em 0; vertical-align: top; text-align: left; }
+h4.subheading.minor { font-size: 0.92em; font-weight: normal; font-style: italic; text-align: left; margin: 0.9em 0 0.3em 0; }

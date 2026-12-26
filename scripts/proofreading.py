@@ -19,6 +19,10 @@ PROOFREADING = [
     # words every reading got wrong
     (2077, "any foree", "any force"),
     (4232, "even Being we-", "even Being we"),
+    # a section's number, garbled, left beside the number layout.py takes from Vision
+    (2110, "\n43. |\n", "\n\n"), (2155, "\nig\n", "\n\n"), (2169, "\n5. |\n", "\n\n"), (4102, "\n< 7:\n", "\n\n"),
+    (4020, "to the measured. |", "to the measured."),
+    (125, "substantially a\nQ 113", "substantially a\n"),           # the page's number and a gathering's mark
 ]
 
 

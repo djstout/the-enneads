@@ -1,22 +1,20 @@
 #!/usr/bin/env python3
-"""Build the Anamnesis Edition EPUB of *The Philosophy of Plotinus* (William Ralph Inge, the Gifford Lectures at
-St. Andrews, 1917–1918; Longmans, Green and Co., London, 1918, in two volumes).
+"""Build the Anamnesis Edition EPUB of *The Enneads* of Plotinus, translated from the Greek by Stephen MacKenna
+(the Library of Philosophical Translations, five volumes: London, Philip Lee Warner, publisher to the Medici Society,
+1917 and 1921; the Medici Society, 1924, 1926 and 1930, the last with B. S. Page).
 
-    python3 scripts/build_epub.py      # writes build/The Philosophy of Plotinus.epub
+    python3 scripts/build_epub.py      # writes build/The Enneads.epub
 
 Sources, all made from free readings of the scans and settled on the scans themselves (docs/plan.md):
-  proofreading/text-final.md      the text of both volumes, page by page (scripts/layout.py, notes.py, find_italics.py);
-                                  its markup is described in scripts/layout.py
-  proofreading/index.md           the two indexes, an entry to a line, keyed from the scan
+  proofreading/text-final.md      the text of the five volumes, page by page (scripts/layout.py, notes.py,
+                                  find_italics.py); its markup is described in scripts/layout.py
   proofreading/about.html         the note on the text
 
-Page numbers: the `<!-- Page N -->` markers are pages of the scan PDFs, Volume II's with 1000 added. A page is
-labelled with its volume, as the index of each volume cites its own pages: i.185, ii.143; the preliminary pages i.vii,
-ii.ix. Volume I's printed page is N - 22 from Lecture I (PDF 23, p. 1) and its roman page N - 6; Volume II's is N - 1016
-and N - 1004. The publisher's list of the author's books (Vol. I, p. ii) is not part of the work and is left out.
-
-Each volume has its own Syllabus of its lectures (the book's table of contents, with each lecture's argument) and its
-own index; this edition keeps both, each in its volume's place, with the index's pages linked.
+Page numbers: the `<!-- Page N -->` markers are pages of the scan PDFs, each volume's after the first with 1000 more
+for each (scripts/volumes.py). A page is labelled with its volume, i.1 to v.254, as the printed page of that volume
+(reconcile.printed_page). Volume IV's scan lacks the leaf of pp. 2-3, which is set from the Toronto copy with its own
+markers ({page N}). The preliminary pages (series title, dedication, title page, the note of the edition's size and the
+contents), which the book leaves unnumbered, are set again as each volume's opening page, without markers.
 """
 import html
 import re
@@ -30,67 +28,67 @@ from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import layout  # noqa: E402
+import reconcile  # noqa: E402
 import text as page_text  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 TEXT = ROOT / "proofreading" / "text-final.md"
-INDEX_MD = ROOT / "proofreading" / "index.md"
 ABOUT = ROOT / "proofreading" / "about.html"
 COVER = ROOT / "artwork" / "cover.jpg"
 CSS = Path(__file__).resolve().parent / "book.css"
-OUT = ROOT / "build" / "The Philosophy of Plotinus.epub"
-BOOK_ID = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, "reader-edition/philosophy-of-plotinus/1918"))
+OUT = ROOT / "build" / "The Enneads.epub"
+BOOK_ID = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, "reader-edition/the-enneads/1917-1930"))
 
 # The Anamnesis Edition: its number (raise it for each release) and who prepared it
 EDITION, EDITION_YEAR, EDITOR = "1.0", "2026", "Daniel Stout II"
-REPO = "https://github.com/djstout/philosophy-of-plotinus"
-SCANS = ["https://archive.org/details/philosophyofplot01inge", "https://archive.org/details/philosophyofplot02ingeuoft"]
+REPO = "https://github.com/djstout/the-enneads"
+SCANS = ["https://archive.org/details/plotinusethicalt0001step", "https://archive.org/details/plotinuspsychicp0002step",
+         "https://archive.org/details/plotinusonnature0003step", "https://archive.org/details/plotinusdivinemi0004step",
+         "https://archive.org/details/plotinusononegoo0005step"]
 
-ROMAN = ["", "i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x", "xi", "xii", "xiii", "xiv", "xv", "xvi",
-         "xvii", "xviii", "xix", "xx", "xxi", "xxii", "xxiii", "xxiv"]
-VOL1 = range(7, 293)          # i.i (the half-title) to i.270, the last page of the index
-VOL2 = range(1005, 1270)      # ii.i to ii.253, the last page of the index
-TITLE_PAGES = {"I": range(7, 11), "II": range(1005, 1009)}     # half-title, verso, title page, verso
-INDEX_PAGES = {"I": range(287, 293), "II": range(1264, 1270)}  # (ii.248, the blank before the index, with it)
+VOL = ["I", "II", "III", "IV", "V"]
+ORDINAL = ["First", "Second", "Third", "Fourth", "Fifth", "Sixth", "Seventh", "Eighth", "Ninth"]
+GAELIC = ["Do ċum glóire Dé ⁊ onóra na h-Éireann,", "i nDoṁnaċ-Broc Baile-Áṫa-Cliaṫ dom,"]
 
-# The lectures, as the Syllabus of each volume gives them: (volume, numbers, the page the lecture begins on)
-LECTURES = [("I", "I", "i.1"), ("I", "II, III", "i.25"), ("I", "IV, V", "i.71"), ("I", "VI, VII, VIII", "i.122"),
-            ("I", "IX–XI", "i.200"), ("II", "XII, XIII", "ii.1"), ("II", "XIV–XVI", "ii.37"),
-            ("II", "XVII, XVIII, XIX", "ii.104"), ("II", "XX, XXI", "ii.163"), ("II", "XXII", "ii.219")]
+# Each volume's preliminary pages, as printed: (year, title, the rest of the title page, imprint, dedication)
+VOLUMES = [
+    ("1917", "The Ethical Treatises",
+     "Being the Treatises of the First Ennead with Porphyry’s Life of Plotinus, and the Preller-Ritter Extracts forming "
+     "a Conspectus of the Plotinian System",
+     "Philip Lee Warner, Publisher to the Medici Society, Limited · 7 Grafton St. London, W. 1 · 1917",
+     [*GAELIC, "Stiofán mac-Enna. Nodlaig 1916."]),
+    ("1921", "Psychic and Physical Treatises", "Comprising the Second and Third Enneads",
+     "Philip Lee Warner, Publisher to the Medici Society, Limited · 7 Grafton St. London, W. 1 · 1921",
+     [*GAELIC, "Stiofán mac-Enna. Nodlaig 1916."]),
+    ("1924", "On the Nature of the Soul", "Being the Fourth Ennead",
+     "The Medici Society, Limited · 7 Grafton St. London, W. 1 · Also at Boston, U.S.A. · 1924",
+     [GAELIC[0], "Stiofán mac-Enna."]),
+    ("1926", "The Divine Mind", "Being the Treatises of the Fifth Ennead",
+     "The Medici Society, Limited · 7 Grafton St. London, W. 1 · Also at Boston, U.S.A. · 1926",
+     [GAELIC[0], "Stiofán mac-Enna."]),
+    ("1930", "On the One and Good", "Being the Treatises of the Sixth Ennead",
+     "London: The Medici Society, Ltd. · Boston: Hale, Cushman &amp; Flint · MCMXXX",
+     [GAELIC[0], "Stiofán mac-Enna."]),
+]
 
-# A note's text where it is set otherwise than the reading gives it: the verse of ii.166 n. 1, a line to a line
-NOTE_TEXT = {
-    "475, v. 16-19. πάλλευκα δ’ ἔχων εἵματα φεύγω // γένεσίν τε βροτῶν καὶ νεκροθήκης οὐ χριμπτόμενος, τήν τ’ ἐμψύχων "
-    "// βρῶσιν ἐδεστῶν πεφύλαγμαι. See":
-        "475, v. 16–19." + "".join(layout.NOTE_LINE + "| " + l for l in (
-            "πάλλευκα δ’ ἔχων εἵματα φεύγω", "γένεσίν τε βροτῶν καὶ νεκροθήκης", "οὐ χριμπτόμενος, τήν τ’ ἐμψύχων",
-            "βρῶσιν ἐδεστῶν πεφύλαγμαι.")) + layout.NOTE_LINE + "See",
-}
+# The book's divisions as printed: (volume, Ennead, the number of its tractates)
+ENNEADS = [(1, 1, 9), (2, 3, 9), (2, 2, 9), (3, 4, 9), (4, 5, 9), (5, 6, 9)]
 
 
-def page_label(pdf):
-    if pdf in VOL1:
-        return "i." + (ROMAN[pdf - 6] if pdf < 23 else str(pdf - 22))
-    if pdf in VOL2:
-        return "ii." + (ROMAN[pdf - 1004] if pdf < 1017 else str(pdf - 1016))
-    return None
+def volume_of(pdf):
+    return reconcile.volume(pdf) // 1000 + 1
+
+
+def page_label(pdf, printed=None):
+    v = volume_of(pdf)
+    if printed is None:
+        printed = 1 if pdf == 3013 else reconcile.printed_page(pdf)
+    return f"{VOL[v - 1].lower()}.{printed}"
 
 
 def page_order(label):
-    vol, p = label.split(".")
-    return (len(vol), 0 if p in ROMAN else 1, ROMAN.index(p) if p in ROMAN else int(p))
-
-
-def lecture_slug(numbers):
-    """lec01, lec02-03, lec09-11: a lecture file by its numbers."""
-    nums = re.findall(r"[IVXL]+", numbers)
-    v = [roman_value(nums[0]), roman_value(nums[-1])]
-    return f"lec{v[0]:02d}" + (f"-{v[1]:02d}" if v[1] != v[0] else "")
-
-
-def roman_value(r):
-    v = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100}
-    return sum(-v[a] if i + 1 < len(r) and v[a] < v[r[i + 1]] else v[a] for i, a in enumerate(r))
+    v, p = label.split(".")
+    return [x.lower() for x in VOL].index(v), int(p)
 
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -98,7 +96,6 @@ def roman_value(r):
 # ---------------------------------------------------------------------------------------------------------------
 
 PB_OPEN, PB_CLOSE = "\x03", "\x04"
-NOTE_LINE = layout.NOTE_LINE
 
 
 def pb(label):
@@ -113,7 +110,7 @@ def small_caps(s):
         if re.fullmatch(r"[IVXLC]+", w):
             return w
         return f'<span class="sc">{w[0] + w[1:].lower()}</span>'
-    return re.sub(r"(?<![\w&;])[A-ZÄÖÜ][A-ZÄÖÜ’]*[A-ZÄÖÜ](?![\w’])", sc, s)
+    return re.sub(r"(?<![\w&;])[A-ZÄÖÜÉ][A-ZÄÖÜÉ’]*[A-ZÄÖÜÉ](?![\w’])|(?<![\w&;])[A-Z](?=’S\b)", sc, s)
 
 
 def typeset(s, refs=None):
@@ -144,45 +141,46 @@ def plain(s):
 # ---------------------------------------------------------------------------------------------------------------
 
 class Section:
-    def __init__(self, kind, first, number=None, title="", file="", volume="I"):
-        self.kind, self.first, self.number, self.title, self.file, self.volume = kind, first, number, title, file, volume
+    def __init__(self, kind, first, title, file, volume, ennead=None, number=None):
+        self.kind, self.first, self.title, self.file = kind, first, title, file
+        self.volume, self.ennead, self.number = volume, ennead, number
         self.marks = ""
         self.subtitles = []
-        self.word = ""
         self.blocks = []          # [kind, text] or [kind, [lines]]
 
 
+ALL_NOTES = {}    # n: (text, page label)
 USED = []
-ALL_NOTES = {}    # n: (text, page label); each section takes those it refers to
 
 
 def load_pages():
-    """The text's pages, and an empty page for each the text has none for (a blank), so that its marker goes with
-    what follows. The title pages and the indexes carry their own."""
+    """The text's pages, and an empty page for each the text has none for (a blank, or a page of the printer's or a
+    library's marks), so that its marker goes with what follows."""
     t = TEXT.read_text(encoding="utf-8")
     pages = {int(n): [x for x in b.split("\n") if x.strip()]
              for n, b in re.findall(r"<!-- Page (\d+) -->\n(.*?)(?=<!-- Page |\Z)", t, re.S)}
-    skip = {p for r in [*TITLE_PAGES.values(), *INDEX_PAGES.values()] for p in r}
-    for p in [*VOL1, *VOL2]:
-        if p not in skip:
+    for base in (0, 1000, 2000, 3000, 4000):
+        mine = [p for p in pages if reconcile.volume(p) == base]
+        for p in range(min(mine), max(mine) + 1):
             pages.setdefault(p, [])
     return pages
 
 
-def side_heading(t):
-    """A lecture's side heading, which the book sets in italic but for its Greek: the italics of the reading (which
-    are uneven) taken off, and every run of words outside parentheses set in italic."""
-    t = t.replace("*", "")
-    parts = re.split(r"(\([^)]*\))", t)
-    return "".join(p if p.startswith("(") or not p.strip() else
-                   re.sub(r"^(\s*)(.*?)(\s*)$", lambda m: f"{m.group(1)}*{m.group(2)}*{m.group(3)}", p) for p in parts)
+FILES = {"Porphyry": "porphyry.xhtml", "Bibliography": "explanatory-matter.xhtml", "The Preller": "conspectus.xhtml",
+         "Note on the Order": "note-on-the-order.xhtml"}
+
+
+def slug(title):
+    return next((f for k, f in FILES.items() if title.startswith(k)), None) or \
+        re.sub(r"[^a-z0-9]+", "-", plain(title).lower()).strip("-")[:40] + ".xhtml"
 
 
 def sections_from_text(pages, words):
     secs = []
     sec = None
     pending = []                  # page labels not yet placed
-    volume = "I"
+    ennead = None
+    vol = 0
 
     def mark():
         nonlocal pending
@@ -190,93 +188,102 @@ def sections_from_text(pages, words):
         pending = []
         return s
 
-    def new(s):
+    def new(s, marked=True):
         nonlocal sec
         sec = s
-        sec.marks = mark()
+        if marked:
+            sec.marks = mark()
         secs.append(sec)
 
+    def add_line(line, pdf):
+        m = re.match(r"\{page (\d+)\}$", line)
+        if m:                      # a page of the Toronto copy's leaf, set in its place (Vol. IV, pp. 2-3)
+            pending.append(page_label(pdf, int(m.group(1))))
+            return
+        line = re.sub(r"\{page (\d+)\} ", lambda m: f"{PB_OPEN}{page_label(pdf, int(m.group(1)))}{PB_CLOSE}", line)
+        m = re.match(r"\{section\} (\d+)$", line)
+        if m:
+            sec.blocks.append(["section", mark() + m.group(1)])
+            return
+        m = re.match(r"\{subtitle\} (.+)", line)
+        if m:
+            sec.subtitles.append(mark() + m.group(1))
+            return
+        m = re.match(r"\{center\} (.+)", line)
+        if m:
+            sec.blocks.append(["centre", mark() + m.group(1)])
+            return
+        m = re.match(r"\{tr\} (.+)", line)
+        if m:
+            cells = [c.strip() for c in m.group(1).split("|")]
+            if sec.blocks and sec.blocks[-1][0] == "table" and len(sec.blocks[-1][1][-1]) == len(cells):
+                sec.blocks[-1][1].append(cells)
+            else:
+                sec.blocks.append(["table", [cells]])
+            if pending:
+                sys.exit(f"page {pdf}: a page marker in a table")
+            return
+        m = re.match(r"(#{2,4}) (.+)", line)
+        if m:
+            sec.blocks.append([f"h{len(m.group(1))}", mark() + m.group(2)])
+            return
+        m = re.match(r"\[\^(\d+)\]: (.+)", line)
+        if m:
+            n = int(m.group(1))
+            if n in ALL_NOTES:
+                sys.exit(f"note {n} twice")
+            ALL_NOTES[n] = (m.group(2), page_label(pdf))
+            return
+        if line.startswith("| "):
+            if sec.blocks and sec.blocks[-1][0] == "poem":
+                sec.blocks[-1][1].append(mark() + line[2:])
+            else:
+                sec.blocks.append(["poem", [mark() + line[2:]]])
+            return
+        if line.startswith("+ "):
+            prev = sec.blocks[-1] if sec.blocks else None
+            if prev is None or prev[0] != "p":
+                sys.exit(f"page {pdf}: a line carries on, but nothing is open: {line[:60]!r}")
+            rest = line[2:]
+            joined = layout.join_lines(prev[1], rest, words)
+            cut = len(joined) - len(rest)
+            if joined.endswith(rest) and prev[1].endswith("-") and cut == len(prev[1]) - 1:
+                cut += re.match(r"[^\s]*", rest).end()          # after the word the page broke
+            prev[1] = joined[:cut] + mark() + joined[cut:]
+            return
+        if re.match(r"[{#>]|\[\^", line):
+            sys.exit(f"page {pdf}: markup not understood: {line[:60]!r}")
+        sec.blocks.append(["p", mark() + line])
+
     for pdf in sorted(pages):
-        if pdf == 1009:           # Volume II: its title pages, and the epigraph that stands after them
-            volume = "II"
-            pending = [page_label(p) for p in TITLE_PAGES["II"]] + pending
-            new(Section("volume", pdf, "II", "Volume II", "volume2.xhtml", "II"))
-        if pdf == 1264:
-            continue
+        v = volume_of(pdf)
+        if v != vol:              # a volume's opening: its preliminary pages, set again
+            vol = v
+            new(Section("volume", pdf, f"Volume {VOL[v - 1]}: {VOLUMES[v - 1][1]}", f"volume{v}.xhtml", v),
+                marked=False)
         pending.append(page_label(pdf))
         for line in pages[pdf]:
-            if line == "# Dedication":
-                new(Section("front", pdf, title="Dedication", file="dedication.xhtml"))
-                continue
-            if line == "# Preface":
-                new(Section("front", pdf, title="Preface", file="preface.xhtml"))
-                continue
-            m = re.match(r"# Syllabus of Lectures (.+)", line)
+            m = re.match(r"# The (\w+) Ennead$", line)
             if m:
-                new(Section("syllabus", pdf, m.group(1), f"Syllabus of Lectures {m.group(1)}",
-                            f"syllabus{len([s for s in secs if s.kind == 'syllabus']) + 1}.xhtml", volume))
+                ennead = ORDINAL.index(m.group(1)) + 1
+                new(Section("ennead", pdf, f"The {m.group(1)} Ennead", f"ennead{ennead}.xhtml", v, ennead))
                 continue
-            m = re.match(r"## (Lectures?) ([IVXL, –]+): (.+)", line)
+            m = re.match(r"## (\w+) Tractate: (.+)", line)
+            if m and ennead:
+                k = ORDINAL.index(m.group(1)) + 1
+                new(Section("tractate", pdf, m.group(2), f"e{ennead}-{k}.xhtml", v, ennead, k))
+                continue
+            m = re.match(r"#{1,2} (Acknowledgements?)$", line)
             if m:
-                new(Section("lecture", pdf, m.group(2), m.group(3), lecture_slug(m.group(2)) + ".xhtml", volume))
-                sec.word = m.group(1)
+                ennead = None
+                new(Section("back", pdf, m.group(1), f"acknowledgements{v}.xhtml", v))
                 continue
-            if line == "## Addenda":
-                new(Section("back", pdf, title="Addenda", file="addenda.xhtml", volume=volume))
-                continue
-            m = re.match(r"\{subtitle\} (.+)", line)
+            m = re.match(r"# (.+)", line)
             if m:
-                sec.subtitles.append(mark() + m.group(1))
+                ennead = None
+                new(Section("matter", pdf, m.group(1), slug(m.group(1)), v))
                 continue
-            m = re.match(r"### (.+)", line)
-            if m:
-                h = side_heading(m.group(1)) if sec.kind == "lecture" else m.group(1)
-                sec.blocks.append(["section", mark() + h])
-                continue
-            m = re.match(r"\[\^(\d+)\]: (.+)", line)
-            if m:
-                n = int(m.group(1))
-                if n in ALL_NOTES:
-                    sys.exit(f"note {n} twice")
-                ALL_NOTES[n] = (m.group(2), page_label(pdf))
-                continue
-            m = re.match(r"\{epigraph\} (.+)", line)
-            if m:
-                kind = "dedication" if sec.title == "Dedication" and pdf == 11 else "epigraph"
-                if sec.blocks and sec.blocks[-1][0] == kind:
-                    sec.blocks[-1][1].append(mark() + m.group(1))
-                else:
-                    sec.blocks.append([kind, [mark() + m.group(1)]])
-                continue
-            m = re.match(r"\{signature\} (.+)", line)
-            if m:
-                if sec.blocks and sec.blocks[-1][0] == "epigraph":
-                    sec.blocks[-1][1].append(mark() + "\x01" + m.group(1))      # the epigraph's attribution
-                elif sec.blocks and sec.blocks[-1][0] == "signature":
-                    sec.blocks[-1][1].append(mark() + m.group(1))
-                else:
-                    sec.blocks.append(["signature", [mark() + m.group(1)]])
-                continue
-            if line.startswith("| "):
-                if sec.blocks and sec.blocks[-1][0] == "poem":
-                    sec.blocks[-1][1].append(mark() + line[2:])
-                else:
-                    sec.blocks.append(["poem", [mark() + line[2:]]])
-                continue
-            if line.startswith("+ "):
-                prev = next((b for b in reversed(sec.blocks) if b[0] == "p"), None)
-                if prev is None or sec.blocks[-1] is not prev:
-                    sys.exit(f"page {pdf}: a line carries on, but nothing is open: {line[:60]!r}")
-                rest = line[2:]
-                joined = layout.join_lines(prev[1], rest, words)
-                cut = len(joined) - len(rest)
-                if joined.endswith(rest) and prev[1].endswith("-") and cut == len(prev[1]) - 1:
-                    cut += re.match(r"[^\s]*", rest).end()          # after the word the page broke
-                prev[1] = joined[:cut] + mark() + joined[cut:]
-                continue
-            if re.match(r"[{#\[>]", line):
-                sys.exit(f"page {pdf}: markup not understood: {line[:60]!r}")
-            sec.blocks.append(["p", mark() + line])
+            add_line(line, pdf)
     if pending:
         sys.exit(f"page markers with nowhere to go: {pending}")
     return secs
@@ -309,58 +316,30 @@ def header(h, kicker=None, marks="", subtitles=()):
 
 
 class Notes:
-    """A section's notes. The book numbers them afresh on each page; this edition numbers them through each chapter,
-    and gives the page of each."""
+    """A section's notes, numbered through it, each giving its page."""
 
     def __init__(self):
-        self.notes, self.used = ALL_NOTES, []
+        self.used = []
 
     def ref(self, n):
-        if n not in self.notes:
+        if n not in ALL_NOTES:
             sys.exit(f"reference {n} but no such note")
-        if n in self.used:
+        if n in USED or n in self.used:
             sys.exit(f"note {n} referred to twice")
         self.used.append(n)
         k = len(self.used)
         return (f'<a class="fn-ref" id="fnref-{k}" href="#fn-{k}" epub:type="noteref" role="doc-noteref">'
                 f'<sup>{k}</sup></a>')
 
-    def body(self, t):
-        """A note's text; its verse, after a line separator and a bar, a line to a line."""
-        for old, new in NOTE_TEXT.items():
-            t = t.replace(old, new)
-        parts = t.split(NOTE_LINE)
-        out = []
-        for k, p in enumerate(parts):
-            if p.startswith("| "):
-                out.append(f'<span class="note-line">{typeset(p[2:], self.ref)}</span>')
-            elif k:
-                out.append(f'<span class="note-prose">{typeset(p, self.ref)}</span>')
-            else:
-                out.append(typeset(p, self.ref))
-        return "".join(out)
-
     def html(self):
-        if self.used != sorted(self.used):
-            sys.exit(f"notes out of order: {self.used}")
         if not self.used:
             return ""
-        out = self._html()
-        if self.used != sorted(self.used):
-            sys.exit(f"notes out of order: {self.used}")
-        return out
-
-    def _html(self):
         rows = []
-        k = 0
-        while k < len(self.used):           # a note's own note joins the list as it is set
-            n = self.used[k]
-            k += 1
-            t, label = self.notes[n]
-            where = f"p. {label}"
+        for k, n in enumerate(self.used, 1):
+            t, label = ALL_NOTES[n]
             back = f'<a class="fn-back" href="#fnref-{k}" title="Back to the text">{k}</a> '
             rows.append(f'<aside class="footnote" epub:type="footnote" role="doc-footnote" id="fn-{k}"><p>'
-                        f'{back}{self.body(t)} <span class="fn-page">({where})</span></p></aside>')
+                        f'{back}{typeset(t)} <span class="fn-page">(p. {label})</span></p></aside>')
         return ('<section class="footnotes" epub:type="footnotes" role="doc-endnotes">'
                 '<h2 class="footnotes-heading">Notes</h2>' + "\n".join(rows) + "</section>")
 
@@ -368,162 +347,130 @@ class Notes:
 def body_html(sec, notes):
     out = []
     opening = True
-    vol = None                    # in the Addenda: the volume whose pages they refer to
     for b in sec.blocks:
         kind = b[0]
         if kind == "section":
-            out.append(f'<h2 class="section-heading">{typeset(b[1], notes.ref)}</h2>')
-            m = re.match(r"Vol\. (I+)$", unmarked(b[1]))
-            vol = m.group(1).lower() if m else vol
+            n = unmarked(b[1])
+            out.append(f'<h2 class="section-number" id="s{n}">{typeset(b[1])}</h2>')
+        elif kind in ("h2", "h3", "h4"):
+            cls = {"h2": "section-heading", "h3": "subheading", "h4": "subheading minor"}[kind]
+            tag = {"h2": "h2", "h3": "h3", "h4": "h4"}[kind]
+            out.append(f'<{tag} class="{cls}">{typeset(b[1], notes.ref)}</{tag}>')
+        elif kind == "centre":
+            out.append(f'<p class="centre">{typeset(b[1], notes.ref)}</p>')
         elif kind == "p":
             t = typeset(b[1], notes.ref)
-            if vol:               # each addendum opens with the page it adds to: a link to that page
-                t = re.sub(r"^((?:<[^>]+>)*)<i>Page</i> (\d+)",
-                           lambda m: f'{m.group(1)}<a href="@@{vol}.{m.group(2)}"><i>Page</i> {m.group(2)}</a>', t)
-            cls = "first" if opening else ""
-            out.append(f'<p class="{cls}">{t}</p>' if cls else f"<p>{t}</p>")
+            out.append(f'<p class="first">{t}</p>' if opening else f"<p>{t}</p>")
         elif kind == "poem":
             out.append('<div class="poem">' + "".join(f'<p class="line">{typeset(l, notes.ref)}</p>' for l in b[1])
                        + "</div>")
-        elif kind == "signature":
-            out.append('<div class="signature">' + "".join(f"<p>{typeset(l)}</p>" for l in b[1]) + "</div>")
-        elif kind == "dedication":
-            out.append('<div class="dedication-page">' + "".join(f'<p class="centre">{typeset(l)}</p>' for l in b[1])
-                       + "</div>")
-        elif kind == "epigraph":
-            rows = []
-            for l in b[1]:
-                if "\x01" in l:
-                    rows.append(f'<p class="epigraph-attr">{typeset(l.replace(chr(1), ""))}</p>')
-                else:
-                    rows.append(f"<p>{typeset(l)}</p>")
-            out.append('<div class="epigraph">' + "".join(rows) + "</div>")
-        opening = kind in ("section", "poem", "epigraph", "dedication")
+        elif kind == "table":
+            rows = "".join("<tr>" + "".join(f"<td>{typeset(c)}</td>" for c in r) + "</tr>" for r in b[1])
+            out.append(f'<div class="table-wrap"><table class="order-table">{rows}</table></div>')
+        opening = kind in ("section", "h2", "h3", "h4", "centre", "poem", "table")
     return out
 
 
 def doc_title(sec):
-    if sec.kind == "lecture":
-        return f"{sec.word} {sec.number}: {plain(sec.title)}"
-    return sec.title
+    if sec.kind == "tractate":
+        return f"{ORDINAL[sec.ennead - 1]} Ennead, {ORDINAL[sec.number - 1]} Tractate: {plain(sec.title)}"
+    return plain(sec.title)
 
 
-def section_doc(sec, secs):
-    notes = Notes()
-    kicker = (f"{sec.word} {sec.number}" if sec.kind == "lecture" else
-              "The Philosophy of Plotinus" if sec.kind == "volume" else None)
-    head = header(typeset(sec.title, notes.ref), kicker, typeset(sec.marks), [typeset(s) for s in sec.subtitles])
+def volume_doc(sec):
+    year, title, sub, imprint, dedication = VOLUMES[sec.volume - 1]
+    by = "Stephen MacKenna and B. S. Page" if sec.volume == 5 else "Stephen MacKenna"
+    return page_doc(doc_title(sec), f"""<div class="title-page volume-page">
+  <p class="edition-tag">The Library of Philosophical Translations · Volume {VOL[sec.volume - 1]}</p>
+  <h1 class="book-title">Plotinus</h1>
+  <p class="book-subtitle">{title}</p>
+  <p class="colophon-small">{sub}</p>
+  <hr class="ornament-rule"/>
+  <p class="book-by">Translated from the Greek by</p>
+  <p class="book-author">{by}</p>
+  <p class="colophon-small">{imprint}</p>
+</div>
+<div class="dedication-page gaelic" lang="ga" xml:lang="ga">
+{"".join(f'<p class="{"right" if k == len(dedication) - 1 else "centre"}">{l}</p>' for k, l in enumerate(dedication))}
+</div>
+<p class="colophon-note">Of this Edition 1000 copies have been printed on pure rag paper.</p>""")
+
+
+def ennead_doc(sec):
+    head = (f'<div class="part-header solo"><p class="part-number">{typeset(sec.marks)}Volume {VOL[sec.volume - 1]}</p>'
+            f'<h1 class="part-title">{html.escape(sec.title)}</h1></div>')
+    return page_doc(sec.title, head + "\n".join(body_html(sec, Notes())))
+
+
+def section_doc(sec):
     if sec.kind == "volume":
-        head = head.replace('<div class="chapter-header">', '<div class="chapter-header volume-header">')
+        return volume_doc(sec)
+    if sec.kind == "ennead":
+        return ennead_doc(sec)
+    notes = Notes()
+    kicker = (f"The {ORDINAL[sec.ennead - 1]} Ennead · {ORDINAL[sec.number - 1]} Tractate"
+              if sec.kind == "tractate" else None)
+    head = header(typeset(sec.title, notes.ref), kicker, typeset(sec.marks), [typeset(s) for s in sec.subtitles])
     body = body_html(sec, notes)
     foot = notes.html()
     USED.extend(notes.used)
     return page_doc(doc_title(sec), head + "\n".join(body) + foot)
 
 
-def index_doc(volume, page_file):
-    """A volume's index as printed, each page number linked to its page in that volume."""
-    linked = 0
-    rows, letters, letter = [], [], None
-    src = INDEX_MD.read_text(encoding="utf-8")
-    src = src.split(f"# Index to Volume {volume}\n", 1)[1].split("\n# Index to Volume", 1)[0]
-    marks = "".join(PB_OPEN + page_label(p) + PB_CLOSE for p in INDEX_PAGES[volume] if p == 1264)
-    v = volume.lower()
-    for line in src.splitlines():
-        m = re.match(r"<!-- Page (\d+) -->", line)
-        if m:
-            marks += PB_OPEN + page_label(int(m.group(1))) + PB_CLOSE
-            continue
-        m = re.match(r"## ([A-Z])$", line)
-        if m:
-            letter = m.group(1)
-            letters.append(letter)
-            rows.append(f'<h2 class="idx-letter" id="idx{v}-{letter}">{typeset(marks)}{letter}</h2>')
-            marks = ""
-            continue
-        if not line.strip():
-            continue
-        body = typeset(line)
-
-        def link(m):
-            nonlocal linked
-            label = f"{v}.{m.group(1)}"
-            if label not in page_file:
-                sys.exit(f"index {volume}: {label} is not in the book ({line[:50]!r})")
-            linked += 1
-            return f'<a class="idx-link" href="{page_file[label]}#p{label}">{m.group(1)}</a>'
-
-        body = re.sub(r"(?<![\w.])(\d{1,3})(?![\w])", link, body)
-        rows.append(f'<p class="idx-entry">{typeset(marks)}{body}</p>')
-        marks = ""
-    title = f"Index to Volume {volume}"
-    out = [header(title),
-           f'<p class="readers-note first">The index of Volume {volume}, which gives the pages of that volume. Tap a '
-           'page number to go to that page.</p>',
-           '<p class="az-bar">' + " ".join(f'<a href="#idx{v}-{c}">{c}</a>' for c in letters) + "</p>", *rows]
-    return page_doc(title, "\n".join(out)), linked
-
-
 def title_page():
-    marks = "".join(pb(page_label(p)) for p in TITLE_PAGES["I"])
-    return page_doc("The Philosophy of Plotinus", f"""<div class="title-page" epub:type="titlepage">
-  <p class="edition-tag">{marks}1918 · Anamnesis Edition</p>
-  <h1 class="book-title">The Philosophy of Plotinus</h1>
-  <p class="book-subtitle">The Gifford Lectures at St. Andrews, 1917–1918</p>
+    return page_doc("The Enneads", f"""<div class="title-page" epub:type="titlepage">
+  <p class="edition-tag">1917–1930 · Anamnesis Edition</p>
+  <h1 class="book-title">The Enneads</h1>
+  <p class="book-subtitle">The Six Enneads in Five Volumes, with Porphyry’s Life of Plotinus</p>
   <hr class="ornament-rule"/>
   <p class="book-by">By</p>
-  <p class="book-author">William Ralph Inge</p>
-  <p class="colophon-small"><i>C.V.O., D.D. · Dean of St. Paul’s · Hon. D.D., Aberdeen · Hon. Fellow of Jesus College,
-  Cambridge, and Hertford College, Oxford · Formerly Lady Margaret Professor of Divinity, Cambridge</i></p>
-  <p class="colophon-small">In Two Volumes</p>
-  <p class="colophon-small">Longmans, Green and Co. · 39 Paternoster Row, London · Fourth Avenue &amp; 30th Street,
-  New York · Bombay, Calcutta, and Madras · 1918</p>
+  <p class="book-author">Plotinus</p>
+  <p class="colophon-small">Translated from the Greek by Stephen MacKenna</p>
+  <p class="colophon-small">(the Sixth Ennead by Stephen MacKenna and B. S. Page)</p>
+  <p class="colophon-small">The Library of Philosophical Translations · London: Philip Lee Warner, Publisher to the
+  Medici Society, 1917–1921 · The Medici Society, 1924–1930</p>
   <p class="colophon-small">Anamnesis Edition {EDITION} · Prepared by {EDITOR}</p>
 </div>""")
 
 
-def headings_of(sec):
-    """A lecture's side headings, in order, each with the page it stands on."""
-    out = []
-    page = page_label(sec.first)
-    for b in sec.blocks:
-        t = b[1] if isinstance(b[1], str) else " ".join(b[1])
-        for m in re.finditer(r"\x03([^\x04]+)\x04", t):
-            page = m.group(1)
-        if b[0] == "section":
-            out.append((unmarked(b[1]), page))
-    return out
+def name_of(s):
+    if s.kind == "tractate":
+        return f"{ORDINAL[s.number - 1]} Tractate: {typeset(unmarked(s.title))}"
+    if s.kind == "volume":
+        return f"Title Page and Dedication"
+    return typeset(unmarked(s.title))
 
 
-def contents_page(secs, page_file):
-    """The Contents: the front matter; each volume with its Syllabus, its lectures (under each its side headings,
-    each linked to its page) and its index; the Addenda."""
-    def at(label):
-        return f'{page_file[label]}#p{label}'
+def first_label(s):
+    m = re.search(PB_OPEN + "([^" + PB_CLOSE + "]+)" + PB_CLOSE, s.marks)
+    return m.group(1) if m else None
 
-    def line(s, name):
-        pg = f' <span class="toc-pg">p. {page_label(s.first)}</span>'
-        sub = "; ".join(f'<a href="{at(p)}">{typeset(h)}</a>' for h, p in headings_of(s)) if s.kind == "lecture" else ""
-        return (f'<li><a href="{s.file}">{name}</a>{pg}' + (f'<br/><span class="toc-sub">{sub}.</span>' if sub else "")
-                + "</li>")
 
-    rows = ['<ul class="toc-list">']
-    rows += [line(s, html.escape(s.title)) for s in secs if s.kind == "front"]
-    rows.append("</ul>")
-    for vol in ("I", "II"):
-        rows.append(f'<h2 class="toc-group">Volume {vol}</h2><ul class="toc-list">')
+def contents_page(secs):
+    """The Contents: each volume, its Enneads with their tractates, and its other matter, each with its page."""
+    rows = []
+    for v in range(1, 6):
+        year, title = VOLUMES[v - 1][:2]
+        rows.append(f'<h2 class="toc-group">Volume {VOL[v - 1]}: {title} ({year})</h2><ul class="toc-list">')
+        open_ennead = False
         for s in secs:
-            if s.volume != vol or s.kind == "front":
+            if s.volume != v:
                 continue
-            if s.kind == "volume":
-                rows.append(line(s, "Volume II: Title and Epigraph"))
-            elif s.kind == "lecture":
-                rows.append(line(s, f"{s.word} {s.number}: {typeset(unmarked(s.title))}"))
-            else:
-                rows.append(line(s, html.escape(s.title)))
-        first = INDEX_PAGES[vol][0] + (1 if vol == "II" else 0)
-        rows.append(f'<li><a href="index{vol.lower().replace("ii", "2").replace("i", "1")}.xhtml">Index to Volume {vol}</a>'
-                    f' <span class="toc-pg">p. {page_label(first)}</span></li></ul>')
+            label = first_label(s)
+            pg = f' <span class="toc-pg">p. {label}</span>' if label else ""
+            if s.kind == "ennead":
+                if open_ennead:
+                    rows.append("</ul></li>")
+                rows.append(f'<li><a href="{s.file}"><b>{html.escape(s.title)}</b></a>{pg}<ul class="toc-list">')
+                open_ennead = True
+                continue
+            if s.kind != "tractate" and open_ennead:
+                rows.append("</ul></li>")
+                open_ennead = False
+            rows.append(f'<li><a href="{s.file}">{name_of(s)}</a>{pg}</li>')
+        if open_ennead:
+            rows.append("</ul></li>")
+        rows.append("</ul>")
     rows.append('<h2 class="toc-group">Anamnesis Edition</h2><ul class="toc-list">'
                 '<li><a href="about.xhtml">About This Edition</a></li></ul>')
     return page_doc("Contents", header("Contents") + "\n".join(rows))
@@ -531,17 +478,24 @@ def contents_page(secs, page_file):
 
 def nav_doc(secs, page_targets):
     toc = ['<li><a href="title.xhtml">Title Page</a></li>', '<li><a href="contents.xhtml">Contents</a></li>']
-    toc += [f'<li><a href="{s.file}">{html.escape(s.title)}</a></li>' for s in secs if s.kind == "front"]
-    for vol in ("I", "II"):
-        items = []
+    for v in range(1, 6):
+        items, sub = [], None
         for s in secs:
-            if s.volume == vol and s.kind != "front":
-                name = (f"{s.word} {s.number}: {plain(s.title)}" if s.kind == "lecture" else
-                        "Title and Epigraph" if s.kind == "volume" else s.title)
-                items.append(f'<li><a href="{s.file}">{html.escape(name)}</a></li>')
-        items.append(f'<li><a href="index{1 if vol == "I" else 2}.xhtml">Index to Volume {vol}</a></li>')
-        first = next(s.file for s in secs if s.volume == vol and s.kind != "front")
-        toc.append(f'<li><a href="{first}">Volume {vol}</a><ol>{"".join(items)}</ol></li>')
+            if s.volume != v:
+                continue
+            name = html.escape(plain(re.sub(r"<[^>]+>", "", name_of(s))) if s.kind != "tractate" else
+                               f"{ORDINAL[s.number - 1]} Tractate: {plain(s.title)}")
+            if s.kind == "ennead":
+                sub = []
+                items.append([f'<li><a href="{s.file}">{html.escape(s.title)}</a>', sub])
+            elif s.kind == "tractate":
+                sub.append(f'<li><a href="{s.file}">{name}</a></li>')
+            else:
+                sub = None
+                items.append([f'<li><a href="{s.file}">{name}</a>', None])
+        lis = "".join(h + (f"<ol>{''.join(c)}</ol>" if c else "") + "</li>" for h, c in items)
+        first = next(s.file for s in secs if s.volume == v)
+        toc.append(f'<li><a href="{first}">Volume {VOL[v - 1]}: {VOLUMES[v - 1][1]}</a><ol>{lis}</ol></li>')
     toc.append('<li><a href="about.xhtml">About This Edition</a></li>')
     plist = "\n".join(f'<li><a href="{f}#p{l}">{l}</a></li>' for l, f in page_targets)
     return f"""<?xml version="1.0" encoding="UTF-8"?>
@@ -558,8 +512,7 @@ def nav_doc(secs, page_targets):
 <nav epub:type="landmarks" id="landmarks" hidden="hidden"><h1>Landmarks</h1><ol>
 <li><a epub:type="titlepage" href="title.xhtml">Title Page</a></li>
 <li><a epub:type="toc" href="contents.xhtml">Contents</a></li>
-<li><a epub:type="bodymatter" href="lec01.xhtml">Lecture I</a></li>
-<li><a epub:type="index" href="index1.xhtml">Index to Volume I</a></li>
+<li><a epub:type="bodymatter" href="{secs[1].file}">Porphyry’s Life of Plotinus</a></li>
 </ol></nav>
 </body>
 </html>
@@ -588,28 +541,32 @@ def opf(files, images):
         props = ' properties="cover-image"' if img == "cover.jpg" else ""
         items.append(f'<item id="img-{Path(img).stem}" href="images/{img}" media-type="image/jpeg"{props}/>')
     spine = "\n".join(f'<itemref idref="x-{Path(f).stem}"/>' for f in files)
+    sources = "\n".join(f"<dc:source>{s}</dc:source>" for s in SCANS)
     return f"""<?xml version="1.0" encoding="UTF-8"?>
 <package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="bookid" xml:lang="en">
 <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 <dc:identifier id="bookid">{BOOK_ID}</dc:identifier>
-<dc:title>The Philosophy of Plotinus</dc:title>
-<dc:creator id="author">William Ralph Inge</dc:creator>
+<dc:title>The Enneads</dc:title>
+<dc:creator id="author">Plotinus</dc:creator>
+<dc:contributor id="translator">Stephen MacKenna</dc:contributor>
+<meta refines="#translator" property="role" scheme="marc:relators">trl</meta>
+<dc:contributor id="translator2">B. S. Page</dc:contributor>
+<meta refines="#translator2" property="role" scheme="marc:relators">trl</meta>
 <dc:contributor id="editor">{EDITOR}</dc:contributor>
 <meta refines="#editor" property="role" scheme="marc:relators">edt</meta>
 <dc:language>en</dc:language>
-<dc:date>1918</dc:date>
+<dc:date>1917</dc:date>
 <dc:publisher>Anamnesis Edition</dc:publisher>
-<dc:description>Dean Inge's Gifford Lectures at St. Andrews, 1917–1918: the classic English account of Plotinus and Neoplatonism, from the world of the third century and Plotinus' forerunners through the World of Sense, the Soul, the Spiritual World and the Absolute to his ethics, religion and aesthetics, read as a living philosophy of the spiritual life. Both volumes of the first edition (Longmans, Green and Co., London, 1918) in one book. Rebuilt from scans, keeping the page numbers of both volumes, the Greek, the Syllabus of each volume and both indexes, with the footnotes linked.</dc:description>
-<dc:source>{SCANS[0]}</dc:source>
-<dc:source>{SCANS[1]}</dc:source>
+<dc:description>The whole of Plotinus in Stephen MacKenna's translation, the one that made the Enneads an English classic: all six Enneads, with Porphyry's Life of Plotinus, MacKenna's Bibliography and Explanatory Matter and the Preller-Ritter extracts forming a conspectus of the Plotinian system. The five volumes of the first edition (London: Philip Lee Warner and the Medici Society, 1917–1930; the last with B. S. Page) in one book, rebuilt from scans, keeping the printed page numbers of every volume.</dc:description>
+{sources}
 <meta property="dcterms:modified">{modified}</meta>
 <meta property="schema:accessMode">textual</meta>
 <meta property="schema:accessModeSufficient">textual</meta>
 <meta property="schema:accessibilityFeature">structuralNavigation</meta>
 <meta property="schema:accessibilityFeature">printPageNumbers</meta>
 <meta property="schema:accessibilityHazard">none</meta>
-<meta property="schema:accessibilitySummary">Headings, linked notes, and the printed page numbers of both volumes.</meta>
-<meta property="pageBreakSource">The Philosophy of Plotinus, Longmans, Green and Co., London, 1918, 2 vols.</meta>
+<meta property="schema:accessibilitySummary">Headings, numbered sections, and the printed page numbers of all five volumes.</meta>
+<meta property="pageBreakSource">Plotinus, translated by Stephen MacKenna, the Medici Society, London, 1917–1930, 5 vols.</meta>
 </metadata>
 <manifest>
 {chr(10).join(items)}
@@ -623,34 +580,29 @@ def opf(files, images):
 
 def check_structure(secs):
     bad = []
-    lecs = [s for s in secs if s.kind == "lecture"]
-    got = [(s.volume, s.number, page_label(s.first)) for s in lecs]
-    if got != LECTURES:
-        bad.append(f"lectures {got}")
-    if [s.number for s in secs if s.kind == "syllabus"] != ["I–XI", "XII–XXII"]:
-        bad.append("not the two Syllabuses")
+    for v, e, n in ENNEADS:
+        got = [s.number for s in secs if s.kind == "tractate" and s.ennead == e]
+        if got != list(range(1, n + 1)):
+            bad.append(f"Ennead {e}: tractates {got}")
+        if [s.volume for s in secs if s.kind == "ennead" and s.ennead == e] != [v]:
+            bad.append(f"Ennead {e} not once in Volume {v}")
+    for s in secs:
+        if s.kind == "tractate":
+            got = [int(unmarked(b[1])) for b in s.blocks if b[0] == "section"]
+            if got and got != list(range(1, len(got) + 1)):
+                bad.append(f"{s.file}: sections {got}")
+    files = [s.file for s in secs]
+    if len(set(files)) != len(files):
+        bad.append(f"files twice: {sorted({f for f in files if files.count(f) > 1})}")
     if bad:
         sys.exit("the text is not the book's structure:\n  " + "\n  ".join(bad))
-
-
-def with_dimensions(doc):
-    """Give every image its width and height, which KOReader needs to lay out a page before the image loads."""
-    def add(m):
-        tag = m.group(0)
-        src = re.search(r'src="images/([^"]+)"', tag)
-        if " width=" in tag or not src:
-            return tag
-        name = src.group(1)
-        with Image.open(COVER) as im:
-            w, h = im.size
-        return tag.replace("<img ", f'<img width="{w}" height="{h}" ', 1)
-    return re.sub(r"<img [^>]*>", add, doc)
 
 
 def main():
     raw = page_text.load()
     words = layout.unbroken_words(raw)
-    secs = sections_from_text(load_pages(), words)
+    pages = load_pages()
+    secs = sections_from_text(pages, words)
     check_structure(secs)
 
     docs = {}
@@ -660,32 +612,11 @@ def main():
         docs["cover.xhtml"] = page_doc("Cover", f'<div class="cover"><img src="images/cover.jpg" alt="Cover" '
                                        f'width="{cw}" height="{ch}"/></div>')
     docs["title.xhtml"] = title_page()
-    docs["contents.xhtml"] = ""                      # in its place; written once the pages are known
+    docs["contents.xhtml"] = contents_page(secs)
     for s in secs:
-        if s.volume == "II" and "index1.xhtml" not in docs:
-            docs["index1.xhtml"] = ""
-        docs[s.file] = section_doc(s, secs)
-    docs["index2.xhtml"] = ""
-    nnotes = len(USED)
+        docs[s.file] = section_doc(s)
     if sorted(USED) != sorted(ALL_NOTES):
         sys.exit(f"notes without a reference: {sorted(set(ALL_NOTES) - set(USED))}")
-    page_file = {}
-    for f, x in docs.items():
-        for l in re.findall(r'<span class="pb" id="p([^"]+)"', x):
-            page_file[l] = f
-    nlinks = 0
-    for vol, f in (("I", "index1.xhtml"), ("II", "index2.xhtml")):
-        docs[f], n = index_doc(vol, page_file)
-        nlinks += n
-    for f in ("index1.xhtml", "index2.xhtml"):
-        for l in re.findall(r'<span class="pb" id="p([^"]+)"', docs[f]):
-            page_file[l] = f
-    def to_page(m):
-        if m.group(1) not in page_file:
-            sys.exit(f"Addenda: page {m.group(1)} is not in the book")
-        return f'href="{page_file[m.group(1)]}#p{m.group(1)}"'
-    docs["addenda.xhtml"], nadd = re.subn(r'href="@@([^"]+)"', to_page, docs["addenda.xhtml"])
-    docs["contents.xhtml"] = contents_page(secs, page_file)
     docs["about.xhtml"] = about_page()
 
     page_targets = []
@@ -695,19 +626,15 @@ def main():
     labels = [l for l, _ in page_targets]
     if len(set(labels)) != len(labels):
         sys.exit(f"page markers in the book twice: {sorted({l for l in labels if labels.count(l) > 1})}")
-    expected = [page_label(p) for p in [*VOL1, *VOL2]]
-    lost = [l for l in expected if l not in set(labels)]
-    if lost:
-        sys.exit(f"pages with no marker: {lost}")
-    extra = [l for l in labels if l not in set(expected)]
-    if extra:
-        sys.exit(f"page markers for no page: {extra}")
+    for v in range(5):            # each volume's pages run from 1 without a gap
+        nums = [page_order(l)[1] for l in labels if page_order(l)[0] == v]
+        if nums != list(range(1, len(nums) + 1)):
+            sys.exit(f"Volume {VOL[v]}: pages {[n for n in range(1, max(nums) + 1) if n not in nums]} missing")
 
     files = list(docs)
     images = ["cover.jpg"] if COVER.exists() else []
     OUT.parent.mkdir(exist_ok=True)
     tmp = OUT.with_suffix(".tmp.epub")
-    docs = {f: with_dimensions(d) for f, d in docs.items()}
     with zipfile.ZipFile(tmp, "w") as z:
         z.writestr(zipfile.ZipInfo("mimetype"), "application/epub+zip", compress_type=zipfile.ZIP_STORED)
         z.writestr("META-INF/container.xml", """<?xml version="1.0" encoding="UTF-8"?>
@@ -723,8 +650,10 @@ def main():
         for img in images:
             z.write(COVER, f"OEBPS/images/{img}", compress_type=zipfile.ZIP_STORED)
     tmp.replace(OUT)
-    print(f"Built {OUT.relative_to(ROOT)} ({OUT.stat().st_size / 1e6:.1f} MB): {len(secs)} sections, "
-          f"{nnotes} notes, {len(page_targets)} page markers, {nlinks} index links, {nadd} Addenda links")
+    ntr = sum(s.kind == "tractate" for s in secs)
+    nsec = sum(b[0] == "section" for s in secs for b in s.blocks)
+    print(f"Built {OUT.relative_to(ROOT)} ({OUT.stat().st_size / 1e6:.1f} MB): {len(secs)} files of text, {ntr} "
+          f"tractates, {nsec} numbered sections, {len(USED)} notes, {len(page_targets)} page markers")
 
 
 if __name__ == "__main__":

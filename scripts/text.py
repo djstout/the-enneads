@@ -214,7 +214,8 @@ def load():
         pages[p] = re.sub(rf"\b({MONTHS})([ \n])loth\b", r"\1\g<2>10th", pages[p])
         pages[p] = pages[p].replace("‘‘", "“")       # the book's opening double quote, which every reading split
         pages[p] = pages[p].replace("& c.", "&c.")    # the book sets &c. close
-        pages[p] = re.sub(r"—-|-—", "—", pages[p])     # the dash, which a reading took for a dash and a hyphen
+        pages[p] = re.sub(r"—-|-—", "—", pages[p])
+        pages[p] = re.sub(r"\b([A-Z]{2,}) ?[‘’'] ?S\b", r"\1’S", pages[p])     # CAIRD’S, set close in capitals     # the dash, which a reading took for a dash and a hyphen
         pages[p] = re.sub(r"[“”] ?‹ ?", "“‘", pages[p])   # a double and a single opening mark, read as one sign
         pages[p] = re.sub(r"\bwilier\b", "willer", pages[p])   # the agent who wills (the readings' "wilier")
         # the æ of -æsthesia, -æsthetic, which the readings take for a, c or cc (anasthesia, telcesthesia)

@@ -1359,7 +1359,7 @@ A complete version; often inaccurate, often only vaguely conveying the meaning; 
 THE GERMAN of HERMANN FRIEDRICH MUELLER (2 vols., Berlin: Weidmann, 1878-80).
 This valuable translation is described by its author as “literal, but scarcely palatable unless taken in conjunction with the Greek text”: both statements are true: in parts the version is, even, meaningless without a close study of the original.
 THE GERMAN of OTTO KIEFER (2 vols., Diederichs: Jena and Leipzig, 1905).
-This is a book of selections, very extensive, purporting, indeed, to omit only what is judged to be out of date, futile or incomprehensible in the original: it is substantially a Q 113
+This is a book of selections, very extensive, purporting, indeed, to omit only what is judged to be out of date, futile or incomprehensible in the original: it is substantially a
 
 <!-- Page 126 -->
 
@@ -1394,13 +1394,13 @@ Another work which would serve as an adequate explanation of practically the who
 “THE PHILOSOPHY OF PLOTINUS,” by DAVID SYLVAN GUTHRIE (Philadelphia, Dunlop Printing Co., 1896): is a brief summary containing a helpful index to the most fundamentally significant passages of the Enneads.
 The valuable works of MISS UNDERHILL, dealing with the history and methods of the schools and masters of mysticism, are too well known to need more than the naming.
 The translator owes acknowledgment to G. R. S. MEADE, whose great labour on the Hermes’ documents gave him much valuable suggestion.
-EDWARD CARPENTER ‘S work “THE ART OF CREATION” (George Allen: 1907) will be found very helpful as exhibiting, in modern terms and with the support of modern metaphysical and scientific investigation, a great deal that is either basic or implied in the Plotinian system.
+EDWARD CARPENTER’S work “THE ART OF CREATION” (George Allen: 1907) will be found very helpful as exhibiting, in modern terms and with the support of modern metaphysical and scientific investigation, a great deal that is either basic or implied in the Plotinian system.
 
 <!-- Page 129 -->
 
 ### French and German
-No specialist student in Plotinus can pass over JULES SIMON ‘S “HISTOIRE DE L’ÉCOLE D’ALEXANDRIE”: it is very full, very minute; it is disfigured in places by a strange, a most unphilosophical scorn where Plotinus’ magnificent attempt to explain the Universe is found to involve the contradictions or lacunæ perhaps inevitable to all such efforts religious or philosophical: Simon’s figure-references to the Enneads are not seldom faulty.
-VACHEROT’ S volume, of the same title as Simon’s, is another work of capital importance: it is described by H. Guyot as intelligent, systematic, the best existing in French and still to be read with profit even after Zeller’s exposition: M. Guyot, however, finds that Vacherot’s Hegelianism somewhat mars his judgments upon the Plotinian system.
+No specialist student in Plotinus can pass over JULES SIMON’S “HISTOIRE DE L’ÉCOLE D’ALEXANDRIE”: it is very full, very minute; it is disfigured in places by a strange, a most unphilosophical scorn where Plotinus’ magnificent attempt to explain the Universe is found to involve the contradictions or lacunæ perhaps inevitable to all such efforts religious or philosophical: Simon’s figure-references to the Enneads are not seldom faulty.
+VACHEROT’S volume, of the same title as Simon’s, is another work of capital importance: it is described by H. Guyot as intelligent, systematic, the best existing in French and still to be read with profit even after Zeller’s exposition: M. Guyot, however, finds that Vacherot’s Hegelianism somewhat mars his judgments upon the Plotinian system.
 “L’Infinite Divine depuis Philon jusqu’A Plotin”: Henri Guyot: (Paris: Alcan: 1906). This little book contains in less than one hundred of its two hundred and fifty pages some of the most original and subtlest analysis, synthesis and interpretation yet presented of Plotinus’ dominant ideas: it is very lucidly written, and even pleasantly: an English translation would add to the language another valuable document of Metaphysical Mysticism.
 “DIE LEHRE VOM LOGOS IN DER GRIECHISCHEN PHILOSOPHIE”: DR. MAX HEINZE: Oldenburg, 1872. A most valuable work.
 “DIE PSYCHOLOGIE DES PLOTIN”: DR. ARTHUR RICHTER: (Halle: 1867).
@@ -1469,7 +1469,7 @@ The Divinity is communicated and approached by the channel of any one of the thr
 Where we meet “The Gods” without any specification we are to understand, according to the context; sometimes the entire Divine Order; sometimes the Divine-Thoughts, The Ideas or Archetypes; sometimes exalted Beings vaguely understood to exist above man as ministers of the Supreme: sometimes the stars and earth, thought of, at least in their soul-part, as Divine-Beings: sometimes the words indicate, vaguely, the souls of lofty men; sometimes there is some vague, sleepy acceptance of the popular notion of the Olympian personalities.
 The DAIMONES are, strictly speaking, lofty powers beneath the “Gods”: in practice they are often confounded with the Gods: the same word is translated here, according to context and English connotation, by “Supernals,” Celestials, Divine Spirits, Blessed Spirits.
 ### Man: His Nature, Powers and Destiny
-PORPHYRY ‘S arrangement of the Enneads has, at least, this one advantage that Plotinus’ work opens for us with a tract dealing mainly—and not inadequately or, on the whole, obscurely—with the Nature of Man: here then we may be very summary.
+PORPHYRY’S arrangement of the Enneads has, at least, this one advantage that Plotinus’ work opens for us with a tract dealing mainly—and not inadequately or, on the whole, obscurely—with the Nature of Man: here then we may be very summary.
 
 <!-- Page 134 -->
 
@@ -1707,7 +1707,7 @@ Similarly we cannot pose two Intellectual-Principles, one in rest and one in mov
 
 So, too, the supposition that a first Intellectual-Principle engenders in the Soul-of-the-All a second Intellectual-Principle intermediate between Divine Mind and Soul, takes away from the Soul its intellective-nature (n) . . . on this hypothesis the Soul would possess not the Divine Intellectual Principle but merely an image of it. . . . We can, therefore, admit only these Three Hypostases in the Supreme; one Transcendent; one Intellectual-Principle, self-identical, unswerving ever, imitating the Father as nearly as may be (n); then Soul, with the reserve that the Soul in us, while in part always dwelling with the Intellectual Existences, is in part fallen to the realm of sense and in part again occupies an intermediate region.’
 ### Notes
-“THE SOUL ‘S INTELLECTIVE-NATURE”:—This refers to the Plotinian doctrine that the Soul is a Logos, a Reason-Principle or Idea or Thought of the Divine Mind:—
+“THE SOUL’S INTELLECTIVE-NATURE”:—This refers to the Plotinian doctrine that the Soul is a Logos, a Reason-Principle or Idea or Thought of the Divine Mind:—
 III. 2, 2. “For what emanates from the Intellectual-Principle is a Reason-Principle, a Logos.”
 III. 6, 18. “The Soul, itself a Divine Thought and possessing the Divine Thoughts, or Ideas, of all things, contains all things concentred within it.”
 If the Soul is one of many Ideas in the Intellectual-Principle it is hard to see why there should be only one All-Soul: but Plotinus is concerned in opposing, not so much the “superfluous multiplication.” of lower forms of Being as the multiplication of grades in the Intellectual-Realm; the ninth tractate of the Second Ennead, “Against the Gnostics,” contains an elaborate refutation of such needless subdivision of the Divine.
@@ -4432,22 +4432,22 @@ No: it is possible to go free of love for the body; to be clean-living, to disre
 IT has been pointed out by several exponents and commentators (for example Whittaker, pp. 31-32) that the logical order of the Enneads is roughly IV., V., VI., II., III., I. Starting from I., therefore, it is best to read in the order I., III., II.
 Since it happens that the second and third tractates fall together in this volume it has been judged advisable to open with the Third as the most natural sequent to the First.
 The order in which Porphyry knew the tractates of the Second and Third Enneads is as follows (see volume i.):—
-III. 1. Third. 2and 3. Forty-seventh and Forty-eighth.
-4. Fifteenth. 5. Fiftieth. 6. Twenty-sixth.
-7. Forty-fifth. 8. Thirtieth. g. Thirteenth.
-II. x. Fortieth. 2. Second. 3. Forty-second.
-4. Twelfth. 5. Twenty-fifth. 6. Seventeenth.
-7. Thirty-seventh. 8. Thirty-fifth. g. Thirty-third.
+{tr} III. | 1. Third. | 2 and 3. Forty-seventh and Forty-eighth. |
+{tr}  | 4. Fifteenth. | 5. Fiftieth. | 6. Twenty-sixth.
+{tr}  | 7. Forty-fifth. | 8. Thirtieth. | 9. Thirteenth.
+{tr} II. | 1. Fortieth. | 2. Second. | 3. Forty-second.
+{tr}  | 4. Twelfth. | 5. Twenty-fifth. | 6. Seventeenth.
+{tr}  | 7. Thirty-seventh. | 8. Thirty-fifth. | 9. Thirty-third.
 Approximately, therefore, the chronological order of the tractates in this volume runs:—
-I. (Second) II. 2.
-III. (Twelfth) II. 4. IV. (Thirteenth) III. 9.
-V. (Fifteenth) III. 4.
-VII. (Twenty-fifth) II. 5.
-IX. (Thirtieth) III. 8.
-XI. (Thirty-fifth) II. 8. XII. (Thirty-seventh) II. 7.
-XIII. (Fortieth) IT. 1. XIV. (Forty-first) IT. 3.
-XV. (Forty-fifth) III. 7. XVI. (Forty-seventh) III. 2.
-XVII. (Forty-eighth) III. 3. XVIII. (Fiftieth) III. 5.
+{tr} I. (Second) II. 2. | II. (Third) III. 1.
+{tr} III. (Twelfth) II. 4. | IV. (Thirteenth) III. 9.
+{tr} V. (Fifteenth) III. 4. | VI. (Seventeenth) II. 6.
+{tr} VII. (Twenty-fifth) II. 5. | VIII. (Twenty-sixth) III. 6.
+{tr} IX. (Thirtieth) III. 8. | X. (Thirty-third) II. 9.
+{tr} XI. (Thirty-fifth) II. 8. | XII. (Thirty-seventh) II. 7.
+{tr} XIII. (Fortieth) II. 1. | XIV. (Forty-first) II. 3.
+{tr} XV. (Forty-fifth) III. 7. | XVI. (Forty-seventh) III. 2.
+{tr} XVII. (Forty-eighth) III. 3. | XVIII. (Fiftieth) III. 5.
 In simple honesty to such readers as do not consult the original, the translator feels obliged to state that he does not pretend to be perfectly satisfied that he has himself understood every passage of which he has been obliged to present a rendering: he has in no case passed for publication any passage or phrase which does
 
 <!-- Page 1258 -->
@@ -4458,7 +4458,7 @@ Readers are reminded that “we read” translates “he says” of the text, an
 ## Acknowledgements
 THE translator desires to acknowledge invaluable help derived from repeated study of “THE PHILOSOPHY OF PLOTINUS,” by WILLIAM RALPH INGE, C. V. O., D.D., etc., Dean of St. Paul’s (Longmans, Green and Co., 1918)—a work fascinating in detail and henceforth the necessary foundation to English speakers of all serious study of Plotinus.
 In several cases of perplexity, the translator consulted MR. E. R. DODDS, of University College, Reading, and profited greatly by his advice: in at least two cases he has adopted readings from a revised text projected by Mr. Dodds.
-DR. KENNETH SYLVAN GUTHRIE ‘S translation, “PLOTINUS’ COMPLETE WORKS” (Comparative Literature Press: Alpine, N.Y., U.S.A., and George Bell, London), came to hand too late to serve in the preparation of this second volume: it will be carefully consulted in the revision of the three Enneads remaining to the completion of this work.
+DR. KENNETH SYLVAN GUTHRIE’S translation, “PLOTINUS’ COMPLETE WORKS” (Comparative Literature Press: Alpine, N.Y., U.S.A., and George Bell, London), came to hand too late to serve in the preparation of this second volume: it will be carefully consulted in the revision of the three Enneads remaining to the completion of this work.
 The translator finds that in his first volume he inadvertently made far too little of the kindly offices of MR. ERNEST R. DEBENHAM, who most generously undertook the entire financial burden of the work: his deepest thanks are here offered for the service by which he is enabled to realise the dominant desire of his life.
 
 <!-- Page 2013 -->
@@ -5416,7 +5416,6 @@ It follows that, for the purposes which have induced this discussion, the stars 
 + natural forces; and the art of doctor or magic healer will compel some one centre to purvey something of its own power to another centre. Just so the All: it purveys spontaneously, but it purveys also under spell; some entity (acting like the healer) is concerned for a member situated within itself and summons the All which, then, pours in its gift; it gives to its own part by the natural law we have cited since the petitioner is no alien to it. Even though the suppliant be a sinner, the answering need not shock us; sinners draw from the brooks; and the giver does not know of the gift but simply gives—though we must remember that all is one woof and the giving is always consonant with the order of the universe. There is, therefore, no necessity by ineluctable law that one who has helped himself to what lies open to all should receive his deserts then and there.
 In sum, we must hold that the All cannot be affected; its leading principle remains for ever immune whatsoever happens to its members; the affection is really present to them, but since nothing existent can be at strife with the total of existence, no such affection conflicts with its impassivity.
 Thus the stars, in so far as they are parts, can be affected and yet are immune on various counts; their will, like that of the All, is untouched, just as their bodies and their characteristic natures are beyond all reach of harm; if they give by means of their souls, their souls lose nothing; their bodies remain unchanged or, if there is ebb or inflow, it is of something going unfelt and coming unawares.
-43. |
 {section} 43
 And the Proficient (the Sage), how does he stand with regard to magic and philtre-spells?
 In the soul he is immune from magic; his reasoning part cannot be touched by it, he cannot be perverted. But there is in him the unreasoning element which comes from the (material) All, and in this he can be affected, or rather this can be affected in him. Philtre-Love, however, he will not know, for that would require the consent of the higher soul to the trouble stirred in the lower. And, just as the
@@ -5875,7 +5874,6 @@ But even that inferior phase thus laid aside will not be destroyed as long as it
 15. (20.)
 Thus far we have offered the considerations appropriate to those asking for demonstration: those whose need is conviction by evidence of the more material order are best met from the abundant records relevant to the subject: there are also the oracles of the Gods ordering the appeasing of wronged souls and the honouring of the dead as still sentient, a practice common to all mankind: and again, not a few souls, once among men, have continued to serve them after quitting the body and by revelations, practically helpful, make clear, as well, that the other souls, too, have not ceased to be.
 ## Eighth Tractate: The Soul’s Descent into Body
-ig
 {section} 1
 Many times it has happened: Lifted out of the body into myself; becoming external to all other things and self-encentered; beholding a marvellous beauty; then, more than ever, assured of community with the loftiest order; enacting the noblest life, acquiring identity with the divine; stationing within It by having attained that activity; poised above whatsoever within the Intellectual is less than the Supreme: yet, there comes the moment of descent from intellection to reasoning, and after that sojourn in the divine, I ask myself how it happens that I can now be descending, and how did the soul ever enter into my body, the soul which, even within the body, is the high thing it has shown itself to be.
 Heraclitus, who urges the examination of this matter, tells of compulsory alternation from contrary to contrary, speaks of ascent and descent, says that “change reposes,” and that “it is weariness to keep toiling at the same things and always beginning again”; but he seems
@@ -6024,7 +6022,6 @@ Let us suppose, even, the first soul to be corporeal.
 Then (by the nature of body) the many souls could result only from the splitting up of that entity, each an entirely different substance: if this body-soul be uniform in kind, each of the resultant souls must be of the one kind; they will all carry the one Form undividedly and will differ only in their volumes. Now, if their being souls depended upon their volumes they would be distinct; but if it is ideal-form that makes them souls, then all are, in virtue of this Idea, one.
 But this is simply saying that there is one identical soul dispersed among many bodies, and that, preceding this, there is yet another not thus dispersed, the source of the soul in dispersion which may be thought of as a widely repeated image of the soul in unity—much as a multitude of seals bear the impression of one ring. By that first mode the soul is a unit broken up into a variety of points: in the second mode it is incorporeal. Similarly if the soul were a condition or modification of body, we could not wonder that this quality (the condition or modification)—this one thing from one source—should be present in many objects. The same reasoning would apply if soul were an effect (or manifestation) of the Conjoint.
 We, of course, hold it to be bodiless, an essential existence.
-5. |
 {section} 5
 How then can a multitude of essential beings be really one?
 Obviously either the one essence will be entire in all, or the many will rise from a one which remains unaltered and yet includes the one-many in virtue of giving itself, without self-abandonment, to its own multiplication.
@@ -7144,7 +7141,7 @@ Knowledge, indeed, may be supposed to entail in relation to the known object som
 
 <!-- Page 4020 -->
 
-+ and similarly with sensation as related to the sense-object. The active will perform some constant function in relation to the passive, as will the measure in relation to the measured. |
++ and similarly with sensation as related to the sense-object. The active will perform some constant function in relation to the passive, as will the measure in relation to the measured.
 But what will emerge from the relation of like to like? Nothing will emerge. Likeness is the inherence of qualitative identity; its entire content is the quality present in the two objects.
 From equality, similarly, nothing emerges. The relation merely presupposes the existence of a quantitative identity; it is nothing but our judgment comparing objects essentially independent and concluding, “This and that have the same magnitude, the same quality; this has produced that; this is superior to that.”
 Again, what meaning can sitting and standing have apart from sitter and stander? The term “habit” either implies a having, in which case it signifies possession, or else it arises from something had, and so denotes quality; and similarly with disposition.
@@ -7984,7 +7981,6 @@ Are we, then, to rank the individual soul, as containing these Reason-
 + Principles, with Sensible Substance? But we do not even identify the Principles (much less Soul) with body; we merely include them in Sensible Quality on the ground that they are connected with body and are activities of body. The constituents of Sensible Substance have already been specified; we have no intention whatever of adding to them Substance bodiless.
 As for Qualities, we hold that they are invariably bodiless, being affections arising within Soul; but, like the Reason-Principles of the individual soul, they are associated with Soul in its apostasy, and are accordingly counted among the things of the lower realm: such affections, torn between two worlds by their objects and their abode, we have assigned to Quality, which is indeed not bodily but manifested in body.
 But we refrain from assigning Soul to Sensible Substance, on the ground that we have already referred to Quality (which is Sensible) those affections of Soul which are related to body. On the contrary, Soul, conceived apart from affection and Reason-Principle, we have restored to its origin, leaving in the lower realm no substance which is in any sense Intellectual.
-< 7:
 {section} 17
 This procedure, if approved, will entail a distinction between psychic and bodily qualities, the latter belonging specifically to body.
 If we decide to refer all souls to the higher, we are still at liberty to perform for Sensible qualities a division founded upon the senses themselves—the eyes, the ears, touch, taste, smell; and if we are to look for further differences, colours may be subdivided according to varieties of vision, sounds according to varieties of hearing, and so with the other senses: sounds may also be classified qualitatively as sweet, harsh, soft.

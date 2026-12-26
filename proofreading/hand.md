@@ -41,3 +41,22 @@ The Soul’s nature and power will be brought out more clearly, more brilliantly
 The material body is made up of parts, each holding its own place, some in mutual opposition and others variously interdependent; the soul is in no such condition; it is not whittled down so that life tells of a part of the soul and springs where some such separate portion impinges; each separate life lives by the soul entire, omnipresent in the likeness of the engendering father, entire in unity and entire in diffused variety. By the power of the soul the manifold and diverse heavenly system is a unit: through soul this universe is a God: and the sun is a God because it is ensouled; so too the stars: and whatsoever we ourselves may be, it is all in virtue of soul; for “dead is viler than dung.”
 This, by which the gods are divine, must be the oldest God of them all: and our own soul is of that same Ideal nature, so that to consider it, purified, freed from all accruement, is to recognise in ourselves that same value which we have found soul to be, honourable above all that is bodily. For what is body but earth, and, taking fire itself (the noblest of material things), what (but soul) is its burning power? So it is with all the compounds of earth and fire, even with water and air added to them?
 If, then, it is the presence of soul that brings worth, how can a man slight himself and run after other things? You honour the Soul elsewhere; honour then yourself.
+
+<!-- Page 1257:10 -->
+% Volume II, p. 245: the two tables of the Note on the Order of the Tractates, which the readings ran together
+{tr} III. | 1. Third. | 2 and 3. Forty-seventh and Forty-eighth. |
+{tr}  | 4. Fifteenth. | 5. Fiftieth. | 6. Twenty-sixth.
+{tr}  | 7. Forty-fifth. | 8. Thirtieth. | 9. Thirteenth.
+{tr} II. | 1. Fortieth. | 2. Second. | 3. Forty-second.
+{tr}  | 4. Twelfth. | 5. Twenty-fifth. | 6. Seventeenth.
+{tr}  | 7. Thirty-seventh. | 8. Thirty-fifth. | 9. Thirty-third.
+Approximately, therefore, the chronological order of the tractates in this volume runs:—
+{tr} I. (Second) II. 2. | II. (Third) III. 1.
+{tr} III. (Twelfth) II. 4. | IV. (Thirteenth) III. 9.
+{tr} V. (Fifteenth) III. 4. | VI. (Seventeenth) II. 6.
+{tr} VII. (Twenty-fifth) II. 5. | VIII. (Twenty-sixth) III. 6.
+{tr} IX. (Thirtieth) III. 8. | X. (Thirty-third) II. 9.
+{tr} XI. (Thirty-fifth) II. 8. | XII. (Thirty-seventh) II. 7.
+{tr} XIII. (Fortieth) II. 1. | XIV. (Forty-first) II. 3.
+{tr} XV. (Forty-fifth) III. 7. | XVI. (Forty-seventh) III. 2.
+{tr} XVII. (Forty-eighth) III. 3. | XVIII. (Fiftieth) III. 5.

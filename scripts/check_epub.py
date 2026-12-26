@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check a build: structure, links, footnotes, figures, page markers, and leftovers from the OCR.
 
-    python3 scripts/check_epub.py                     # checks build/The Philosophy of Plotinus.epub
+    python3 scripts/check_epub.py                     # checks build/The Enneads.epub
     python3 scripts/check_epub.py --show split_para   # lists the cases of one check
 
 Exits with 1 if anything structural is wrong or any leftover count is above zero.
@@ -17,7 +17,7 @@ from xml.dom import minidom
 
 from PIL import Image
 
-DEFAULT = Path(__file__).resolve().parent.parent / "build" / "The Philosophy of Plotinus.epub"
+DEFAULT = Path(__file__).resolve().parent.parent / "build" / "The Enneads.epub"
 
 
 def plain(s):
@@ -81,7 +81,7 @@ def main():
     for n, t in text_files.items():
         if n.endswith(("table.xhtml", "title.xhtml", "contents.xhtml", "epigraphs.xhtml", "dedication.xhtml", "about.xhtml")):
             continue
-        t = re.sub(r'<div class="amulet".*?</div>', "", t, flags=re.S)          # Pascal's amulet: lines, not paragraphs
+        t = re.sub(r'<div class="dedication-page".*?</div>', "", t, flags=re.S)   # the dedication: lines, not paragraphs
         t = re.sub(r"</table>\s*</div>\s*<p", '</table></div><p class="after-table"', t)
         for cls, p in re.findall(r'<p( class="[^"]*")?>(.*?)</p>', t, re.S):
             paras.append((n, cls or "", plain(re.sub(r'<a class="fn-[^"]*"[^>]*>.*?</a>', "", p))))
