@@ -81,7 +81,7 @@ def main():
     for n, t in text_files.items():
         if n.endswith(("table.xhtml", "title.xhtml", "contents.xhtml", "epigraphs.xhtml", "dedication.xhtml", "about.xhtml")):
             continue
-        t = re.sub(r'<div class="dedication-page".*?</div>', "", t, flags=re.S)   # the dedication: lines, not paragraphs
+        t = re.sub(r'<div class="dedication-page[^"]*".*?</div>', "", t, flags=re.S)   # the dedication: lines, not paragraphs
         t = re.sub(r"</table>\s*</div>\s*<p", '</table></div><p class="after-table"', t)
         for cls, p in re.findall(r'<p( class="[^"]*")?>(.*?)</p>', t, re.S):
             paras.append((n, cls or "", plain(re.sub(r'<a class="fn-[^"]*"[^>]*>.*?</a>', "", p))))
